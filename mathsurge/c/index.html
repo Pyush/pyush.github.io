@@ -113,9 +113,8 @@
       if (/Android/i.test(navigator.userAgent)) {
         var play = document.getElementById('install').href;
         var open = document.getElementById('open');
-        // Keep pyush.github.io here: installed MathSurge versions only handle that host.
-        // Switch to ultimateplaystudio.com once a MathSurge release with the new host is widely installed.
-        open.href = 'intent://pyush.github.io/mathsurge/c/?code=' + encodeURIComponent(code) +
+        // MathSurge 1.2.5+ handles this host; older installs fall back to Play to update.
+        open.href = 'intent://ultimateplaystudio.com/mathsurge/c/?code=' + encodeURIComponent(code) +
           '#Intent;scheme=https;package=com.mathsurge.app;S.browser_fallback_url=' +
           encodeURIComponent(play) + ';end';
         open.hidden = false;
