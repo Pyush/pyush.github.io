@@ -14,4 +14,5 @@ APPS = [
     ('snakesladders', 'Snakes &amp; Ladders', 'com.snakesladders.editions', 'https://ultimateplaystudio.com/snakes-ladders-privacy/', True),
     ('mergequest', 'Merge Quest', 'com.mergequest.app', 'https://ultimateplaystudio.com/mergequest-site/privacy.html', True),
     ('brainboost', 'BrainBoost', 'com.brainboost.game', 'https://ultimateplaystudio.com/brainboost-privacy/', True),
+    ('dotandgrain', 'Dot &amp; Grain', 'com.dotandgrain.game', 'https://ultimateplaystudio.com/dotandgrain/privacy/', False),
 ]

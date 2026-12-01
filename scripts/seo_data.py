@@ -222,4 +222,21 @@ APPS = {
              'Yes. BrainBoost is free to play, with ads that never appear during play. Remove Ads, a one-time purchase, turns off the banner and the in-between ads.'),
         ],
     },
+    'dotandgrain': {
+        'title': 'Dot & Grain – Relaxing Sliding Tile Puzzle Game, Offline',
+        'description': ('A calm sliding-tile brain puzzle on a wooden tray: 120 levels in five worlds, daily '
+                        'challenges, an endless mode up to 8×8 and a pattern creator. Plays offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'A relaxing sliding-tile puzzle: 120 levels, daily challenges',
+        'faq': [
+            ('How do you play Dot & Grain?',
+             'Slide coloured dots into the single empty gap on a wooden tray until the board matches the target pattern. Later worlds add fixed walnut pegs, a fifth colour on 5×5 boards and move-limited Blitz levels.'),
+            ('Does Dot & Grain work offline?',
+             'Yes. Every level, the daily challenge and endless mode play offline, with no account to create. Signing in to Google Play Games is optional, for the leaderboard and achievements.'),
+            ('Is every puzzle solvable?',
+             'Yes. Each board is made by scrambling a solved pattern with legal moves, so every puzzle can be solved, usually in the par number of moves shown on the target card.'),
+            ('Is Dot & Grain free?',
+             'Yes. Dot & Grain is free to play, with a small banner and an occasional ad between levels, never in the middle of a puzzle. A one-time purchase removes ads and unlocks every board and colour theme.'),
+        ],
+    },
 }

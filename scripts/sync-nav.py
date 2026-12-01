@@ -73,8 +73,12 @@ HEADER = re.compile(r'<nav class="site-nav".*?</nav>'
                     r'|<details class="apps-menu">.*?</details>\s*<script src="[^"]*site\.js" defer></script>', re.S)
 FOOTER = re.compile(r'<div class="footer-grid">.*?<div class="footer-bottom">', re.S)
 
+# Privacy policies and terms hosted on this site, e.g. dotandgrain/privacy/index.html.
+LEGAL = [f'{slug}/{sub}/index.html' for slug, *_ in APPS for sub in ('privacy', 'terms')
+         if (ROOT / slug / sub / 'index.html').exists()]
+
 # mathsurge/c/ is a challenge landing page with its own header, so it isn't listed.
-for page in ['index.html', *(f'{slug}/index.html' for slug, *_ in APPS)]:
+for page in ['index.html', *(f'{slug}/index.html' for slug, *_ in APPS), *LEGAL]:
     path = ROOT / page
     prefix = '../' * page.count('/')
     text = path.read_text(encoding='utf-8')

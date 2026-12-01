@@ -23,6 +23,7 @@ from seo_data import APPS, BRAND, EMAIL, HOME, SITE
 from social import SOCIAL
 
 ROOT = Path(__file__).resolve().parent.parent
+LEGAL = ('privacy', 'terms')
 TODAY = datetime.date.today().isoformat()
 ORG = {'@type': 'Organization', '@id': SITE + '#organization', 'name': BRAND, 'url': SITE,
        'logo': SITE + 'assets/logo-512.png', 'email': EMAIL,
@@ -102,13 +103,15 @@ def app_page(slug, d):
     text = path.read_text(encoding='utf-8')
     url = f'{SITE}{slug}/'
     name = html.unescape(re.search(r'<h1>(.*?)</h1>', text).group(1))
-    play = re.search(r'class="btn btn-play" href="([^"]+)"', text).group(1)
+    # Apps not on Google Play yet show a "Coming soon" span instead of the Play link.
+    play_link = re.search(r'class="btn btn-play" href="([^"]+)"', text)
+    play = play_link.group(1) if play_link else None
     shots = [SITE + 'assets/' + s for s in re.findall(r'src="\.\./assets/([a-z]+-\d\.webp)"', text)]
     app = {'@type': 'MobileApplication', '@id': url + '#app', 'name': name, 'url': url,
            'description': d['description'], 'operatingSystem': 'Android',
            'applicationCategory': d['category'], 'genre': d['genre'],
            'image': f'{SITE}assets/{slug}-icon.png', 'screenshot': shots,
-           'installUrl': play, 'sameAs': [play],
+           **({'installUrl': play, 'sameAs': [play]} if play else {}),
            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
            'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
     crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
@@ -157,6 +160,9 @@ def home_page(names):
 
 def sitemap():
     urls = [SITE] + [f'{SITE}{slug}/' for slug, *_ in APP_LIST]
+    # Privacy policies and terms hosted on this site (e.g. dotandgrain/privacy/).
+    urls += [f'{SITE}{slug}/{sub}/' for slug, *_ in APP_LIST for sub in LEGAL
+             if (ROOT / slug / sub / 'index.html').exists()]
     body = '\n'.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>' for u in urls)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
