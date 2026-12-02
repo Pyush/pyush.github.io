@@ -239,4 +239,21 @@ APPS = {
              'Yes. Dot & Grain is free to play, with a small banner and an occasional ad between levels, never in the middle of a puzzle. A one-time purchase removes ads and unlocks every board and colour theme.'),
         ],
     },
+    'drift15': {
+        'title': 'Drift 15 – 15 Puzzle Speed Timer Game, Offline',
+        'description': ('The classic 15 puzzle built for speed: a millisecond timer, averages, ranks, a daily scramble '
+                        'and friend challenges, on boards from 3×3 to 8×8. No ads, plays offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'The classic 15 puzzle, built for speed',
+        'faq': [
+            ('How do you play Drift 15?',
+             'Slide the numbered tiles into the empty space until they match the target pattern. Tap a tile to slide its whole row or column, or drag it and it follows your finger.'),
+            ('Does Drift 15 work offline?',
+             'Yes. Every mode, including the daily scramble, plays offline with no account to create.'),
+            ('Is every puzzle solvable?',
+             'Yes. Every scramble is checked before you see it, and rated from Easy to Expert against others of the same size.'),
+            ('Does Drift 15 have ads?',
+             'No. Drift 15 has no ads and no in-app purchases.'),
+        ],
+    },
 }
