@@ -242,7 +242,7 @@ APPS = {
     'drift15': {
         'title': 'Drift 15 – 15 Puzzle Speed Timer Game, Offline',
         'description': ('The classic 15 puzzle built for speed: a millisecond timer, averages, ranks, a daily scramble '
-                        'and friend challenges, on boards from 3×3 to 8×8. No ads, plays offline.'),
+                        'and friend challenges, on boards from 3×3 to 8×8. Plays offline.'),
         'category': 'GameApplication', 'genre': 'Puzzle',
         'share': 'The classic 15 puzzle, built for speed',
         'faq': [
@@ -252,8 +252,8 @@ APPS = {
              'Yes. Every mode, including the daily scramble, plays offline with no account to create.'),
             ('Is every puzzle solvable?',
              'Yes. Every scramble is checked before you see it, and rated from Easy to Expert against others of the same size.'),
-            ('Does Drift 15 have ads?',
-             'No. Drift 15 has no ads and no in-app purchases.'),
+            ('Is Drift 15 free?',
+             'Yes. Drift 15 is free to play, with a small banner on menu screens and an occasional ad between puzzles, never while you play. A one-time purchase removes ads.'),
         ],
     },
 }
