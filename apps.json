@@ -42,6 +42,14 @@
       "category": "games"
     },
     {
+      "id": "com.dotandgrain.game",
+      "name": "Dot & Grain",
+      "subtitle": "Sliding Puzzle",
+      "tagline": "Relaxing sliding-tile puzzle: 120 levels, daily challenges and boards up to 8×8.",
+      "icon": "https://ultimateplaystudio.com/assets/dotandgrain-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
