@@ -106,7 +106,7 @@ def app_page(slug, d):
     # Apps not on Google Play yet show a "Coming soon" span instead of the Play link.
     play_link = re.search(r'class="btn btn-play" href="([^"]+)"', text)
     play = play_link.group(1) if play_link else None
-    shots = [SITE + 'assets/' + s for s in re.findall(r'src="\.\./assets/([a-z]+(?:-art)?-\d\.webp)"', text)]
+    shots = [SITE + 'assets/' + s for s in re.findall(r'src="\.\./assets/([a-z0-9]+(?:-art)?-\d\.webp)"', text)]
     app = {'@type': 'MobileApplication', '@id': url + '#app', 'name': name, 'url': url,
            'description': d['description'], 'operatingSystem': 'Android',
            'applicationCategory': d['category'], 'genre': d['genre'],
@@ -161,7 +161,10 @@ def home_page(names):
 def sitemap():
     urls = [SITE] + [f'{SITE}{slug}/' for slug, *_ in APP_LIST]
     # Privacy policies and terms hosted on this site (e.g. dotandgrain/privacy/).
-    urls += [f'{SITE}{slug}/{sub}/' for slug, *_ in APP_LIST for sub in LEGAL
+    # Some belong to apps without a page yet (e.g. sortopia/), so look at the folders too.
+    slugs = [slug for slug, *_ in APP_LIST]
+    slugs += sorted({p.parent.parent.name for sub in LEGAL for p in ROOT.glob(f'*/{sub}/index.html')} - set(slugs))
+    urls += [f'{SITE}{slug}/{sub}/' for slug in slugs for sub in LEGAL
              if (ROOT / slug / sub / 'index.html').exists()]
     body = '\n'.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>' for u in urls)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
