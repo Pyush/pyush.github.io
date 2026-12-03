@@ -16,6 +16,6 @@ APPS = [
     ('brainboost', 'BrainBoost', 'com.brainboost.game', 'https://ultimateplaystudio.com/brainboost-privacy/', True),
     ('dotandgrain', 'Dot &amp; Grain', 'com.dotandgrain.game', 'https://ultimateplaystudio.com/dotandgrain/privacy/', True),
     ('drift15', 'Drift 15', 'com.drift15.game', 'https://ultimateplaystudio.com/drift15/privacy/', True),
-    ('gridfit', 'GridFit', 'com.gridfit.game', 'https://ultimateplaystudio.com/gridfit/privacy/', False),
+    ('gridfit', 'GridFit', 'com.gridfit.game', 'https://ultimateplaystudio.com/gridfit/privacy/', True),
     ('sortopia', 'Sortopia', 'com.sortopia.game', 'https://ultimateplaystudio.com/sortopia/privacy/', False),
 ]
