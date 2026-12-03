@@ -328,6 +328,8 @@ a { color: inherit; }
   border-radius: 14px; border: 1px solid var(--rule); scroll-snap-align: start; flex: none;
   background: var(--chip);
 }
+/* Store artwork, shown whole */
+.shots-art img { aspect-ratio: 9 / 16; }
 
 /* App detail pages */
 .app-hero { padding: 40px 0 8px; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }

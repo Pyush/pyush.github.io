@@ -106,7 +106,7 @@ def app_page(slug, d):
     # Apps not on Google Play yet show a "Coming soon" span instead of the Play link.
     play_link = re.search(r'class="btn btn-play" href="([^"]+)"', text)
     play = play_link.group(1) if play_link else None
-    shots = [SITE + 'assets/' + s for s in re.findall(r'src="\.\./assets/([a-z]+-\d\.webp)"', text)]
+    shots = [SITE + 'assets/' + s for s in re.findall(r'src="\.\./assets/([a-z]+(?:-art)?-\d\.webp)"', text)]
     app = {'@type': 'MobileApplication', '@id': url + '#app', 'name': name, 'url': url,
            'description': d['description'], 'operatingSystem': 'Android',
            'applicationCategory': d['category'], 'genre': d['genre'],
