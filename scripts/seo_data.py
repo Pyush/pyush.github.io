@@ -253,7 +253,24 @@ APPS = {
             ('Is every puzzle solvable?',
              'Yes. Every scramble is checked before you see it, and rated from Easy to Expert against others of the same size.'),
             ('Is Drift 15 free?',
-             'Yes. Drift 15 is free to play, with a small banner on menu screens and an occasional ad between puzzles, never while you play. A one-time purchase removes ads.'),
+             'Yes. Drift 15 is free to play, with a small banner on menu screens and an occasional ad between puzzles, never while you play. You can also choose to watch an ad for Zen hints or a 24-hour theme trial. A one-time purchase removes ads and includes both.'),
+        ],
+    },
+    'gridfit': {
+        'title': 'GridFit – Logic Block Puzzle Game, Offline',
+        'description': ('Rotate and fit every block into the grid: 100 logic puzzles, an endless arcade and a daily '
+                        'challenge with the same pieces for everyone. Plays offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': '100 block puzzles, an endless arcade and a daily challenge',
+        'faq': [
+            ('How do you play GridFit?',
+             'Drag blocks from the tray onto the grid. In Challenge levels, tap a block to rotate it and fit every piece around the walls. In Endless and Daily games, fill rows and columns to clear them.'),
+            ('Does GridFit work offline?',
+             'Yes. Every level, Endless Arcade and the Daily Challenge play offline with no account to create. Ads need an internet connection.'),
+            ('Is every level solvable?',
+             'Yes. All 100 Challenge levels are checked by a solver, and hints can place a block for you when you are stuck.'),
+            ('Is GridFit free?',
+             'Yes. GridFit is free to play, with a banner on menu screens, an occasional ad between levels, and optional reward videos for extra hints or a revive. There are no in-app purchases.'),
         ],
     },
 }
