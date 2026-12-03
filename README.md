@@ -31,7 +31,7 @@ Root of the GitHub Pages site at https://ultimateplaystudio.com/ (repo `pyush.gi
 - `app-ads.txt`: checked by AdMob for every app in the account
 - `scripts/seo_data.py` + `scripts/seo.py`: titles, descriptions, FAQs and structured data for search. Edit the data file, then run `python3 scripts/seo.py` (add `--images` to redraw the 1200×630 share images in `assets/og/`)
 - `scripts/social.py`: social profile links and icons, used by the footer (`sync-nav.py`) and the structured data (`seo.py`)
-- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
+- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`, `gridfit/privacy/`, `gridfit/terms/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
 - `robots.txt`, `sitemap.xml` (written by `seo.py`), `404.html`
 - `brand/`: logo and Play Console developer-page images
 
