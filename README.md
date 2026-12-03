@@ -21,18 +21,19 @@ Root of the GitHub Pages site at https://ultimateplaystudio.com/ (repo `pyush.gi
 | Dot & Grain: Sliding Puzzle | Relaxing sliding-tile puzzle: 120 levels, daily challenges, endless mode up to 8×8 | [/dotandgrain/](https://ultimateplaystudio.com/dotandgrain/) | [com.dotandgrain.game](https://play.google.com/store/apps/details?id=com.dotandgrain.game) | [dotandgrain/privacy](https://ultimateplaystudio.com/dotandgrain/privacy/) · [terms](https://ultimateplaystudio.com/dotandgrain/terms/) |
 | Drift 15: Magnetic Slide Puzzle | The 15 puzzle built for speed: timer, ranks, daily scramble, friend challenges (coming soon) | [/drift15/](https://ultimateplaystudio.com/drift15/) | com.drift15.game (not live yet) | [drift15/privacy](https://ultimateplaystudio.com/drift15/privacy/) |
 | GridFit: Logic Block Puzzle | Block-fitting logic puzzle: 100 levels, endless arcade, daily challenge (coming soon) | [/gridfit/](https://ultimateplaystudio.com/gridfit/) | com.gridfit.game (not live yet) | [gridfit/privacy](https://ultimateplaystudio.com/gridfit/privacy/) · [terms](https://ultimateplaystudio.com/gridfit/terms/) |
+| Sortopia: Sorting Puzzle | Colourful sorting puzzle for all ages: 100 levels, daily challenge, endless mode (coming soon) | [/sortopia/](https://ultimateplaystudio.com/sortopia/) | com.sortopia.game (not live yet) | [sortopia/privacy](https://ultimateplaystudio.com/sortopia/privacy/) · [terms](https://ultimateplaystudio.com/sortopia/terms/) |
 
 ## Files
 
 - `index.html`: home page with a card for each app
-- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`, `gridfit/`: app pages (`/surjam/` is the website on SurJam's Play listing)
+- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`, `gridfit/`, `sortopia/`: app pages (`/surjam/` is the website on SurJam's Play listing)
 - `mathsurge/c/`: MathSurge challenge links, with `.well-known/assetlinks.json` so they open in the app
 - `scripts/apps.py`: the list of apps that `scripts/sync-nav.py` and `scripts/make-qr.py` read
 - `assets/`: shared stylesheet, icons, screenshots and the "scan to install" QR codes (`qr-<app>.svg`, regenerate with `python3 scripts/make-qr.py`; needs `pip install segno`)
 - `app-ads.txt`: checked by AdMob for every app in the account
 - `scripts/seo_data.py` + `scripts/seo.py`: titles, descriptions, FAQs and structured data for search. Edit the data file, then run `python3 scripts/seo.py` (add `--images` to redraw the 1200×630 share images in `assets/og/`)
 - `scripts/social.py`: social profile links and icons, used by the footer (`sync-nav.py`) and the structured data (`seo.py`)
-- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`, `gridfit/privacy/`, `gridfit/terms/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
+- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`, `gridfit/privacy/`, `gridfit/terms/`, `sortopia/privacy/`, `sortopia/terms/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
 - `robots.txt`, `sitemap.xml` (written by `seo.py`), `404.html`
 - `brand/`: logo and Play Console developer-page images
 

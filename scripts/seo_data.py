@@ -273,4 +273,20 @@ APPS = {
              'Yes. GridFit is free to play, with a banner on menu screens, an occasional ad between levels, and optional reward videos for extra hints or a revive. There are no in-app purchases.'),
         ],
     },
+    'sortopia': {
+        'title': 'Sortopia – Colourful Sorting Puzzle Game, Offline',
+        'description': 'A colourful sorting puzzle game: 100 levels in five worlds, a daily challenge, endless mode, an album to fill and rooms to restore. No timers. Plays offline.',
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': '100 colourful sorting puzzles in five worlds',
+        'faq': [
+            ('How do you play Sortopia?',
+             'Tap an object and then the basket or shelf it belongs to, or drag it straight there. Baskets may ask for a colour, kind, shape or size, and later levels combine rules.'),
+            ('Does Sortopia work offline?',
+             'Yes. Every level, the daily challenge and endless mode play offline, with no account to create. Ads and purchases need an internet connection.'),
+            ('Is every level solvable?',
+             'Yes. All 100 levels are checked by a solver, and hints can point you to a good next move when you are stuck.'),
+            ('Is Sortopia free?',
+             'Yes. Sortopia is free to play and every level can be finished for free. Players aged 2–5 see no ads, and players aged 6–12 see only reward videos they choose to watch. From 13, there are also occasional ads between levels, never during a puzzle. Optional one-time purchases remove the ads between levels or add three board backgrounds. There are no coin packs or loot boxes.'),
+        ],
+    },
 }
