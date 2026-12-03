@@ -20,11 +20,12 @@ Root of the GitHub Pages site at https://ultimateplaystudio.com/ (repo `pyush.gi
 | BrainBoost: Brain Training | 20 quick brain games for memory, focus, math and logic, with a Daily Workout and Brain Age test | [/brainboost/](https://ultimateplaystudio.com/brainboost/) | [com.brainboost.game](https://play.google.com/store/apps/details?id=com.brainboost.game) | [brainboost-privacy](https://ultimateplaystudio.com/brainboost-privacy/) |
 | Dot & Grain: Sliding Puzzle | Relaxing sliding-tile puzzle: 120 levels, daily challenges, endless mode up to 8×8 | [/dotandgrain/](https://ultimateplaystudio.com/dotandgrain/) | [com.dotandgrain.game](https://play.google.com/store/apps/details?id=com.dotandgrain.game) | [dotandgrain/privacy](https://ultimateplaystudio.com/dotandgrain/privacy/) · [terms](https://ultimateplaystudio.com/dotandgrain/terms/) |
 | Drift 15: Magnetic Slide Puzzle | The 15 puzzle built for speed: timer, ranks, daily scramble, friend challenges (coming soon) | [/drift15/](https://ultimateplaystudio.com/drift15/) | com.drift15.game (not live yet) | [drift15/privacy](https://ultimateplaystudio.com/drift15/privacy/) |
+| GridFit: Logic Block Puzzle | Block-fitting logic puzzle: 100 levels, endless arcade, daily challenge (coming soon) | [/gridfit/](https://ultimateplaystudio.com/gridfit/) | com.gridfit.game (not live yet) | [gridfit/privacy](https://ultimateplaystudio.com/gridfit/privacy/) · [terms](https://ultimateplaystudio.com/gridfit/terms/) |
 
 ## Files
 
 - `index.html`: home page with a card for each app
-- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`: app pages (`/surjam/` is the website on SurJam's Play listing)
+- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`, `gridfit/`: app pages (`/surjam/` is the website on SurJam's Play listing)
 - `mathsurge/c/`: MathSurge challenge links, with `.well-known/assetlinks.json` so they open in the app
 - `scripts/apps.py`: the list of apps that `scripts/sync-nav.py` and `scripts/make-qr.py` read
 - `assets/`: shared stylesheet, icons, screenshots and the "scan to install" QR codes (`qr-<app>.svg`, regenerate with `python3 scripts/make-qr.py`; needs `pip install segno`)
