@@ -50,6 +50,14 @@
       "category": "games"
     },
     {
+      "id": "com.drift15.game",
+      "name": "Drift 15",
+      "subtitle": "Magnetic Slide Puzzle",
+      "tagline": "The 15 puzzle built for speed: millisecond timer, ranks, daily scramble and boards up to 8×8.",
+      "icon": "https://ultimateplaystudio.com/assets/drift15-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
