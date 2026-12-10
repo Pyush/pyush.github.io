@@ -289,4 +289,21 @@ APPS = {
              'Yes. Sortopia is free to play and every level can be finished for free. Players aged 2–5 see no ads, and players aged 6–12 see only reward videos they choose to watch. From 13, there are also occasional ads between levels, never during a puzzle. Optional one-time purchases remove the ads between levels or add three board backgrounds. There are no coin packs or loot boxes.'),
         ],
     },
+    'beadamid': {
+        'title': 'Beadamid – 3D Bead Puzzle Game, Offline',
+        'description': ('Fit twelve bead pieces onto a flat peg board or up a 3D pyramid: 120 puzzles in five tiers '
+                        'and a daily challenge. Plays offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': '120 bead puzzles on a peg board and a 3D pyramid',
+        'faq': [
+            ('How do you play Beadamid?',
+             'Drag the twelve bead pieces from the tray onto the board until every peg is filled. Tap a piece to rotate it and double-tap to flip it. In 3D puzzles, build up a five-layer pyramid that you can turn, tilt and zoom.'),
+            ('Does Beadamid work offline?',
+             'Yes. Every puzzle and the Daily Challenge play offline, with no account to create. Ads and the Zen Pack purchase need an internet connection.'),
+            ('Is every puzzle solvable?',
+             'Yes. Every puzzle is checked to have a solution, and a hint places one piece where it belongs when you are stuck.'),
+            ('Is Beadamid free?',
+             'Yes. Beadamid is free to play and every puzzle can be finished for free. There are no ads while you play: a banner on the level list, a short ad now and then after you finish a puzzle, and a video only if you ask for more than three hints on one puzzle. An optional one-time Zen Pack removes all ads, gives unlimited hints and adds a calm Zen theme.'),
+        ],
+    },
 }

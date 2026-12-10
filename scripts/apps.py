@@ -18,4 +18,5 @@ APPS = [
     ('drift15', 'Drift 15', 'com.drift15.game', 'https://ultimateplaystudio.com/drift15/privacy/', True),
     ('gridfit', 'GridFit', 'com.gridfit.game', 'https://ultimateplaystudio.com/gridfit/privacy/', True),
     ('sortopia', 'Sortopia', 'com.sortopia.game', 'https://ultimateplaystudio.com/sortopia/privacy/', False),
+    ('beadamid', 'Beadamid', 'com.beadamid.game', 'https://ultimateplaystudio.com/beadamid/privacy/', False),
 ]
