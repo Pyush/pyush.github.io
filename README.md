@@ -23,18 +23,19 @@ Root of the GitHub Pages site at https://ultimateplaystudio.com/ (repo `pyush.gi
 | GridFit: Logic Block Puzzle | Block-fitting logic puzzle: 100 levels, endless arcade, daily challenge | [/gridfit/](https://ultimateplaystudio.com/gridfit/) | [com.gridfit.game](https://play.google.com/store/apps/details?id=com.gridfit.game) | [gridfit/privacy](https://ultimateplaystudio.com/gridfit/privacy/) · [terms](https://ultimateplaystudio.com/gridfit/terms/) |
 | Sortopia: Sorting Puzzle | Colourful sorting puzzle for all ages: 100 levels, daily challenge, endless mode (coming soon) | [/sortopia/](https://ultimateplaystudio.com/sortopia/) | com.sortopia.game (not live yet) | [sortopia/privacy](https://ultimateplaystudio.com/sortopia/privacy/) · [terms](https://ultimateplaystudio.com/sortopia/terms/) |
 | Beadamid: 3D Bead Puzzle | Bead-fitting puzzle on a flat peg board and a 3D pyramid: 120 puzzles, daily challenge (coming soon) | [/beadamid/](https://ultimateplaystudio.com/beadamid/) | com.beadamid.game (not live yet) | [beadamid/privacy](https://ultimateplaystudio.com/beadamid/privacy/) · [terms](https://ultimateplaystudio.com/beadamid/terms/) |
+| Candy Ball Sort: Color Sorting Puzzle | Ball-sorting puzzle with boards up to 10×10, a daily challenge and four arcade modes (coming soon) | [/candyballsort/](https://ultimateplaystudio.com/candyballsort/) | com.candyballsort.game (not live yet) | [candyballsort/privacy](https://ultimateplaystudio.com/candyballsort/privacy/) · [terms](https://ultimateplaystudio.com/candyballsort/terms/) |
 
 ## Files
 
 - `index.html`: home page with a card for each app
-- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`, `gridfit/`, `sortopia/`, `beadamid/`: app pages (`/surjam/` is the website on SurJam's Play listing)
+- `surjam/`, `hokayantra/`, `mathsurge/`, `scribevault/`, `undercover/`, `rasidly/`, `scanrow/`, `kodijunction/`, `blokonia/`, `snakesladders/`, `mergequest/`, `brainboost/`, `dotandgrain/`, `drift15/`, `gridfit/`, `sortopia/`, `beadamid/`, `candyballsort/`: app pages (`/surjam/` is the website on SurJam's Play listing)
 - `mathsurge/c/`: MathSurge challenge links, with `.well-known/assetlinks.json` so they open in the app
 - `scripts/apps.py`: the list of apps that `scripts/sync-nav.py` and `scripts/make-qr.py` read
 - `assets/`: shared stylesheet, icons, screenshots and the "scan to install" QR codes (`qr-<app>.svg`, regenerate with `python3 scripts/make-qr.py`; needs `pip install segno`)
 - `app-ads.txt`: checked by AdMob for every app in the account
 - `scripts/seo_data.py` + `scripts/seo.py`: titles, descriptions, FAQs and structured data for search. Edit the data file, then run `python3 scripts/seo.py` (add `--images` to redraw the 1200×630 share images in `assets/og/`)
 - `scripts/social.py`: social profile links and icons, used by the footer (`sync-nav.py`) and the structured data (`seo.py`)
-- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`, `gridfit/privacy/`, `gridfit/terms/`, `sortopia/privacy/`, `sortopia/terms/`, `beadamid/privacy/`, `beadamid/terms/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
+- `dotandgrain/privacy/`, `dotandgrain/terms/`, `drift15/privacy/`, `gridfit/privacy/`, `gridfit/terms/`, `sortopia/privacy/`, `sortopia/terms/`, `beadamid/privacy/`, `beadamid/terms/`, `candyballsort/privacy/`, `candyballsort/terms/`: privacy policies and terms hosted on this site; `sync-nav.py` and `seo.py` pick up any `<slug>/privacy/` or `<slug>/terms/` page
 - `robots.txt`, `sitemap.xml` (written by `seo.py`), `404.html`
 - `brand/`: logo and Play Console developer-page images
 

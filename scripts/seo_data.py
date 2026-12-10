@@ -306,4 +306,21 @@ APPS = {
              'Yes. Beadamid is free to play and every puzzle can be finished for free. There are no ads while you play: a banner on the level list, a short ad now and then after you finish a puzzle, and a video only if you ask for more than three hints on one puzzle. An optional one-time Zen Pack removes all ads, gives unlimited hints and adds a calm Zen theme.'),
         ],
     },
+    'candyballsort': {
+        'title': 'Candy Ball Sort – Color Sorting Puzzle Game',
+        'description': ('Sort glossy candy balls into tubes, one color per tube: big 10×10 boards, a daily challenge, '
+                        'arcade modes and 10 skins. Every board is solvable.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Sort candy balls by color on boards up to 10×10',
+        'faq': [
+            ('How do you play Candy Ball Sort?',
+             'Tap a tube to lift its top ball, then tap another tube to drop it there. A ball can land on an empty tube or on a ball of the same color. Use the buffer slots above the board to park a ball for later. Fill every tube with a single color to clear the level.'),
+            ('Is every board solvable?',
+             'Yes. Every board is checked with a solver before you play it. If a move leaves a board that can no longer be solved, the game tells you straight away, so you can undo instead of playing on.'),
+            ('Does Candy Ball Sort work offline?',
+             'Yes. Every level, the Daily Challenge and the arcade modes play offline, with no account to create. Ads need an internet connection.'),
+            ('Is Candy Ball Sort free?',
+             'Yes. Candy Ball Sort is free to play and every level can be finished for free. There are no ads while you sort: a short ad now and then between levels from level 9, and a video only when you choose one, for an extra buffer slot or a missed Daily Challenge. There are no purchases.'),
+        ],
+    },
 }
