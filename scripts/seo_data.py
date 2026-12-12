@@ -323,4 +323,21 @@ APPS = {
              'Yes. Candy Ball Sort is free to play and every level can be finished for free. There are no ads while you sort: a short ad now and then between levels from level 9, and a video only when you choose one, for an extra buffer slot or a missed Daily Challenge. There are no purchases.'),
         ],
     },
+    'tapgrid': {
+        'title': 'Tap Grid – Arrow Puzzle Game',
+        'description': ('Tap arrows to slide them off the board in the right order: 15 board shapes, stones, locks, ice '
+                        'and bombs, a daily puzzle and a 60-second Rush mode. Every level is solvable.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Slide every arrow off the board in the right order',
+        'faq': [
+            ('How do you play Tap Grid?',
+             'Tap an arrow to slide it off the board in the direction it points. It only leaves if nothing is in its way; if another arrow blocks it, you lose a heart. Work out the right order and clear every arrow to finish the level.'),
+            ('Is every level solvable?',
+             'Yes. Every board is built to have a solution and is checked with a solver before you play it. Hints show you a safe move when you are stuck, and you can undo a move.'),
+            ('Does Tap Grid work offline?',
+             'Yes. Every level, the daily puzzle and Rush mode play offline, with no account to create. Ads and purchases need an internet connection.'),
+            ('Is Tap Grid free?',
+             'Yes. Tap Grid is free to play and every level can be finished for free. It shows a banner, a short ad after every third level you clear, and a video only when you choose one, for an extra life or two free hints. An optional Remove Ads purchase turns off banner and between-level ads, and hint packs are optional.'),
+        ],
+    },
 }

@@ -20,4 +20,5 @@ APPS = [
     ('sortopia', 'Sortopia', 'com.sortopia.game', 'https://ultimateplaystudio.com/sortopia/privacy/', False),
     ('beadamid', 'Beadamid', 'com.beadamid.game', 'https://ultimateplaystudio.com/beadamid/privacy/', False),
     ('candyballsort', 'Candy Ball Sort', 'com.candyballsort.game', 'https://ultimateplaystudio.com/candyballsort/privacy/', False),
+    ('tapgrid', 'Tap Grid', 'com.tapgrid.game', 'https://ultimateplaystudio.com/tapgrid/privacy/', False),
 ]

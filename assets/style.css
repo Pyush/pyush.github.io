@@ -42,6 +42,8 @@
   --beadamid-2: #4f7a5c;
   --candyballsort: #c0306f;
   --candyballsort-2: #0f8a6a;
+  --tapgrid: #c8441f;
+  --tapgrid-2: #2c4a7d;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
 }
 @media (prefers-color-scheme: dark) {
@@ -89,6 +91,8 @@
   --beadamid-2: #9fd0ab;
   --candyballsort: #ff8fc0;
   --candyballsort-2: #6ee7b7;
+  --tapgrid: #ff9a7a;
+  --tapgrid-2: #fbbf5a;
     --shadow: none;
   }
 }
@@ -136,6 +140,8 @@
   --beadamid-2: #9fd0ab;
   --candyballsort: #ff8fc0;
   --candyballsort-2: #6ee7b7;
+  --tapgrid: #ff9a7a;
+  --tapgrid-2: #fbbf5a;
   --shadow: none;
 }
 
@@ -308,6 +314,7 @@ a { color: inherit; }
 .sortopia { --accent: var(--sortopia); --accent-2: var(--sortopia-2); }
 .beadamid { --accent: var(--beadamid); --accent-2: var(--beadamid-2); }
 .candyballsort { --accent: var(--candyballsort); --accent-2: var(--candyballsort-2); }
+.tapgrid { --accent: var(--tapgrid); --accent-2: var(--tapgrid-2); }
 
 /* Buttons */
 .btn {
