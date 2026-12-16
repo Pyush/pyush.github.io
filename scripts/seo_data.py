@@ -325,7 +325,7 @@ APPS = {
     },
     'tapgrid': {
         'title': 'Tap Grid – Arrow Puzzle Game',
-        'description': ('Tap arrows to slide them off the board in the right order: 15 board shapes, stones, locks, ice '
+        'description': ('Tap arrows to slide them off the board in the right order: 35+ board shapes from fruits to world landmarks, stones, locks, ice '
                         'and bombs, a daily puzzle and a 60-second Rush mode. Every level is solvable.'),
         'category': 'GameApplication', 'genre': 'Puzzle',
         'share': 'Slide every arrow off the board in the right order',
