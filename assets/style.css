@@ -44,6 +44,8 @@
   --candyballsort-2: #0f8a6a;
   --tapgrid: #c8441f;
   --tapgrid-2: #2c4a7d;
+  --pocketguild: #9a6408;
+  --pocketguild-2: #2f3d6b;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
 }
 @media (prefers-color-scheme: dark) {
@@ -93,6 +95,8 @@
   --candyballsort-2: #6ee7b7;
   --tapgrid: #ff9a7a;
   --tapgrid-2: #fbbf5a;
+  --pocketguild: #ffcd28;
+  --pocketguild-2: #8fa6e8;
     --shadow: none;
   }
 }
@@ -142,6 +146,8 @@
   --candyballsort-2: #6ee7b7;
   --tapgrid: #ff9a7a;
   --tapgrid-2: #fbbf5a;
+  --pocketguild: #ffcd28;
+  --pocketguild-2: #8fa6e8;
   --shadow: none;
 }
 
@@ -315,6 +321,7 @@ a { color: inherit; }
 .beadamid { --accent: var(--beadamid); --accent-2: var(--beadamid-2); }
 .candyballsort { --accent: var(--candyballsort); --accent-2: var(--candyballsort-2); }
 .tapgrid { --accent: var(--tapgrid); --accent-2: var(--tapgrid-2); }
+.pocketguild { --accent: var(--pocketguild); --accent-2: var(--pocketguild-2); }
 
 /* Buttons */
 .btn {

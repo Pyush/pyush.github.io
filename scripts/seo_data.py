@@ -340,4 +340,21 @@ APPS = {
              'Yes. Tap Grid is free to play and every level can be finished for free. It shows a banner, a short ad after every third level you clear, and a video only when you choose one, for an extra life or two free hints. An optional Remove Ads purchase turns off banner and between-level ads, and hint packs are optional.'),
         ],
     },
+    'pocketguild': {
+        'title': 'Pocket Guild – Dungeon & Forge Action RPG',
+        'description': ('Raid a deep dungeon in quick runs, grab the gold and ore your enemies drop, topple floor bosses and forge '
+                        'stronger gear back at your guild outpost. A bite-sized action RPG that plays offline.'),
+        'category': 'GameApplication', 'genre': 'Role Playing',
+        'share': 'Raid the dungeon, grab the loot, forge stronger gear',
+        'faq': [
+            ('How do you play Pocket Guild?',
+             'Drag the stick to move your hero, tap to slash and dash out of danger. Each dungeon floor is a few waves of monsters and a boss, and takes a couple of minutes. You keep all the gold and ore you pick up, even if your hero falls, and spend it back in town to forge better gear.'),
+            ('Does Pocket Guild work offline?',
+             'Yes. The dungeon, the forge and your outpost all play offline, with no account to create. Reward videos and purchases need an internet connection.'),
+            ('Is Pocket Guild free?',
+             'Yes. Pocket Guild is free to play. It shows a video only when you choose one, for example to double the loot from a floor or to revive your hero. Gem packs, a Starter Pack and a Premium Battle Pass are optional purchases.'),
+            ('Is there online multiplayer?',
+             'No. Guild members, mercenaries and the rivals in the Abyss rankings are all run by the game, so you can play any time without waiting for other players.'),
+        ],
+    },
 }
