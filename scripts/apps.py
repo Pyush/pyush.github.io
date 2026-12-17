@@ -17,7 +17,7 @@ APPS = [
     ('dotandgrain', 'Dot &amp; Grain', 'com.dotandgrain.game', 'https://ultimateplaystudio.com/dotandgrain/privacy/', True),
     ('drift15', 'Drift 15', 'com.drift15.game', 'https://ultimateplaystudio.com/drift15/privacy/', True),
     ('gridfit', 'GridFit', 'com.gridfit.game', 'https://ultimateplaystudio.com/gridfit/privacy/', True),
-    ('sortopia', 'Sortopia', 'com.sortopia.game', 'https://ultimateplaystudio.com/sortopia/privacy/', False),
+    ('sortopia', 'Sortopia', 'com.sortopia.game', 'https://ultimateplaystudio.com/sortopia/privacy/', True),
     ('beadamid', 'Beadamid', 'com.beadamid.game', 'https://ultimateplaystudio.com/beadamid/privacy/', False),
     ('candyballsort', 'Candy Ball Sort', 'com.candyballsort.game', 'https://ultimateplaystudio.com/candyballsort/privacy/', False),
     ('tapgrid', 'Tap Grid', 'com.tapgrid.game', 'https://ultimateplaystudio.com/tapgrid/privacy/', False),
