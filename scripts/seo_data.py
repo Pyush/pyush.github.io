@@ -342,17 +342,17 @@ APPS = {
     },
     'pocketguild': {
         'title': 'Pocket Guild – Dungeon & Forge Action RPG',
-        'description': ('Raid a deep dungeon in quick runs, grab the gold and ore your enemies drop, topple floor bosses and forge '
+        'description': ('Explore a deep dungeon in quick runs, collect the gold and ore your enemies drop, defeat floor bosses and craft '
                         'stronger gear back at your guild outpost. A bite-sized action RPG that plays offline.'),
         'category': 'GameApplication', 'genre': 'Role Playing',
-        'share': 'Raid the dungeon, grab the loot, forge stronger gear',
+        'share': 'Explore the dungeon, defeat its bosses, craft your gear',
         'faq': [
             ('How do you play Pocket Guild?',
              'Drag the stick to move your hero, tap to slash and dash out of danger. Each dungeon floor is a few waves of monsters and a boss, and takes a couple of minutes. You keep all the gold and ore you pick up, even if your hero falls, and spend it back in town to forge better gear.'),
             ('Does Pocket Guild work offline?',
              'Yes. The dungeon, the forge and your outpost all play offline, with no account to create. Reward videos and purchases need an internet connection.'),
             ('Is Pocket Guild free?',
-             'Yes. Pocket Guild is free to play. It shows a video only when you choose one, for example to double the loot from a floor or to revive your hero. Gem packs, a Starter Pack and a Premium Battle Pass are optional purchases.'),
+             'Yes. Pocket Guild is free to play. It shows a video only when you choose one, for example to double the rewards from a floor or to revive your hero. Gem packs, a Starter Pack and a Premium Battle Pass are optional purchases. Gold and gems can be spent on some random items, and the game shows the chances before you buy.'),
             ('Is there online multiplayer?',
              'No. Guild members, mercenaries and the rivals in the Abyss rankings are all run by the game, so you can play any time without waiting for other players.'),
         ],
