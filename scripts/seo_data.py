@@ -341,7 +341,7 @@ APPS = {
         ],
     },
     'pocketguild': {
-        'title': 'Pocket Guild – Dungeon & Forge Action RPG',
+        'title': 'Pocket Guild – Offline Dungeon Action RPG',
         'description': ('Explore a deep dungeon in quick runs, collect the gold and ore your enemies drop, defeat floor bosses and craft '
                         'stronger gear back at your guild outpost. A bite-sized action RPG that plays offline.'),
         'category': 'GameApplication', 'genre': 'Role Playing',
