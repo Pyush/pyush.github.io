@@ -58,6 +58,22 @@
       "category": "games"
     },
     {
+      "id": "com.gridfit.game",
+      "name": "GridFit",
+      "subtitle": "Logic Block Puzzle",
+      "tagline": "Rotate and fit every block: 100 logic puzzles, an endless arcade and a daily challenge.",
+      "icon": "https://ultimateplaystudio.com/assets/gridfit-icon.png",
+      "category": "games"
+    },
+    {
+      "id": "com.sortopia.game",
+      "name": "Sortopia",
+      "subtitle": "Sorting Puzzle",
+      "tagline": "Colourful sorting puzzle: 100 levels in five worlds, a daily challenge and endless mode.",
+      "icon": "https://ultimateplaystudio.com/assets/sortopia-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.tapgrid.game",
       "name": "Tap Grid",
       "subtitle": "Arrow Puzzle",
