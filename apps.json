@@ -58,6 +58,14 @@
       "category": "games"
     },
     {
+      "id": "com.tapgrid.game",
+      "name": "Tap Grid",
+      "subtitle": "Arrow Puzzle",
+      "tagline": "Slide every arrow off the board in the right order: 35+ shapes, a daily puzzle and 60s Rush.",
+      "icon": "https://ultimateplaystudio.com/assets/tapgrid-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
