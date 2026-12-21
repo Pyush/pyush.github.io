@@ -82,6 +82,14 @@
       "category": "games"
     },
     {
+      "id": "com.pocketguild.game",
+      "name": "Pocket Guild",
+      "subtitle": "Dungeon RPG",
+      "tagline": "Short dungeon runs, floor bosses and gear crafting, with a guild outpost to grow.",
+      "icon": "https://ultimateplaystudio.com/assets/pocketguild-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
