@@ -357,4 +357,21 @@ APPS = {
              'No. Guild members, mercenaries and the rivals in the Abyss rankings are all run by the game, so you can play any time without waiting for other players.'),
         ],
     },
+    'cubevolley': {
+        'title': 'Cube Volley – Voxel Blaster Puzzle Game',
+        'description': ('Send cute blaster bots to shoot spinning voxel sculptures apart, colour by colour: 48 models, '
+                        'linked bot chains, boosters and a daily challenge.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Blast spinning voxel sculptures apart, one colour at a time',
+        'faq': [
+            ('How do you play Cube Volley?',
+             'Tap a blaster bot in the queue to send it to the firing deck. Each bot fires only at cubes of its own colour on the spinning voxel sculpture. Plan the order so the deck never jams, and clear every cube to finish the stage.'),
+            ('What are linked chains and hidden colour cores?',
+             'Linked chains are two to five bots joined together that deploy at the same time. Hidden colour cores are cubes of a colour buried inside a model: they only appear once you blast away the cubes covering them.'),
+            ('Does Cube Volley work offline?',
+             'Yes. You can play every level and the Daily Challenge offline, with no account to create. Ads and purchases need an internet connection.'),
+            ('Is Cube Volley free?',
+             'Yes. From level 3, a short ad may appear when you continue to the next level, at most once every 45 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases include Remove Ads, coin packs and a permanent extra firing pad.'),
+        ],
+    },
 }
