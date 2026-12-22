@@ -48,6 +48,8 @@
   --pocketguild-2: #2f3d6b;
   --cubevolley: #b45309;
   --cubevolley-2: #1e4d7a;
+  --citytourrunner: #c2410c;
+  --citytourrunner-2: #be185d;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
 }
 @media (prefers-color-scheme: dark) {
@@ -101,6 +103,8 @@
   --pocketguild-2: #8fa6e8;
   --cubevolley: #ffb347;
   --cubevolley-2: #6ec6ff;
+  --citytourrunner: #ffa94d;
+  --citytourrunner-2: #ff7ac0;
     --shadow: none;
   }
 }
@@ -154,6 +158,8 @@
   --pocketguild-2: #8fa6e8;
   --cubevolley: #ffb347;
   --cubevolley-2: #6ec6ff;
+  --citytourrunner: #ffa94d;
+  --citytourrunner-2: #ff7ac0;
   --shadow: none;
 }
 
@@ -329,6 +335,7 @@ a { color: inherit; }
 .tapgrid { --accent: var(--tapgrid); --accent-2: var(--tapgrid-2); }
 .pocketguild { --accent: var(--pocketguild); --accent-2: var(--pocketguild-2); }
 .cubevolley { --accent: var(--cubevolley); --accent-2: var(--cubevolley-2); }
+.citytourrunner { --accent: var(--citytourrunner); --accent-2: var(--citytourrunner-2); }
 
 /* Buttons */
 .btn {

@@ -374,4 +374,21 @@ APPS = {
              'Yes. From level 3, a short ad may appear when you continue to the next level, at most once every 45 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases include Remove Ads, coin packs and a permanent extra firing pad.'),
         ],
     },
+    'citytourrunner': {
+        'title': 'City Tour Runner – 3D Endless Runner Through India',
+        'description': ('Run, jump and slide through Ahmedabad, Mumbai, Jaipur and Bengaluru, then do tricks down '
+                        'Himalayan snow: endless levels, daily challenges, festivals.'),
+        'category': 'GameApplication', 'genre': 'Action',
+        'share': 'Run through India\'s cities and down Himalayan snow',
+        'faq': [
+            ('How do you play City Tour Runner?',
+             'Swipe left or right to change lanes, swipe up to jump and swipe down to slide under barriers. Collect coins, dodge auto-rickshaws, barricades and low banners, and reach the finish gate to clear the level. On snow levels you ride a hover-sled: swipe in the air to flip and spin for combo points.'),
+            ('Which cities can I run through?',
+             'Ahmedabad, Mumbai, Jaipur and Bengaluru, plus Himalayan downhill snow levels. Levels never run out: each new level builds a fresh track, and an Endless mode lets you chase your best distance.'),
+            ('What is there to do every day?',
+             'A Daily Challenge track that is the same for everyone, three daily missions with a reward chest, a seven-day login streak, postcards to collect in each city, weekend events, and festival events for Christmas, Uttarayan, Holi and Diwali. Optional evening reminders are off unless you turn them on.'),
+            ('Is City Tour Runner free, and does it work offline?',
+             'Yes. It is free to play and needs no account. You can play offline; ads and purchases need a connection. A short ad may appear after every third run, at most once every two minutes, and reward videos play only when you choose one. There are no banner ads, and a one-time Remove Ads purchase turns off the full-screen ads.'),
+        ],
+    },
 }
