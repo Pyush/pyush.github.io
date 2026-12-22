@@ -73,9 +73,10 @@ HEADER = re.compile(r'<nav class="site-nav".*?</nav>'
                     r'|<details class="apps-menu">.*?</details>\s*<script src="[^"]*site\.js" defer></script>', re.S)
 FOOTER = re.compile(r'<div class="footer-grid">.*?<div class="footer-bottom">', re.S)
 
-# Privacy policies and terms hosted on this site, e.g. dotandgrain/privacy/index.html.
-LEGAL = [f'{slug}/{sub}/index.html' for slug, *_ in APPS for sub in ('privacy', 'terms')
-         if (ROOT / slug / sub / 'index.html').exists()]
+# Privacy policies and terms hosted on this site, e.g. dotandgrain/privacy/index.html. Some belong
+# to apps without a page or menu entry yet (e.g. villatilematch/), so look at the folders too.
+LEGAL = sorted(p.relative_to(ROOT).as_posix() for sub in ('privacy', 'terms')
+               for p in ROOT.glob(f'*/{sub}/index.html'))
 
 # mathsurge/c/ is a challenge landing page with its own header, so it isn't listed.
 for page in ['index.html', *(f'{slug}/index.html' for slug, *_ in APPS), *LEGAL]:
