@@ -28,4 +28,5 @@ APPS = [
     ('fruitclash', 'Fruit Clash', 'com.fruitclash.game', 'https://ultimateplaystudio.com/fruitclash/privacy/', False),
     ('splashblaster', 'Splash Blaster', 'com.splashblaster.game', 'https://ultimateplaystudio.com/splashblaster/privacy/', False),
     ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', False),
+    ('turbocourier', 'Turbo Courier 3D', 'com.turbocourier3d.game', 'https://ultimateplaystudio.com/turbocourier/privacy/', False),
 ]

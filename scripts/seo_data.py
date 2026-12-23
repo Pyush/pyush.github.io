@@ -458,4 +458,20 @@ APPS = {
              'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear after a match, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases are Remove Ads, the VIP Boss skin and three coin packs.'),
         ],
     },
+    'turbocourier': {
+        'title': 'Turbo Courier 3D – Rooftop Delivery Racing',
+        'description': 'Leap rooftops, fly through neon rings and deliver the package before time runs out. Three routes, three vans, nitro and drifting. No ads.',
+        'category': 'GameApplication', 'genre': 'Racing',
+        'share': 'Leap rooftops. Deliver on time.',
+        'faq': [
+            ('How do you play Turbo Courier 3D?',
+             'The van drives itself, so you steer, boost and brake. Jump the gaps between rooftops, dodge the barriers and reach the green delivery pad before time runs out. Crashes damage the package, and a wrecked package ends the run.'),
+            ('How do nitro and drift work?',
+             'Hold Nitro for a burst of speed. It refills over time, and faster while you drift, so sliding through a turn sets up your next boost.'),
+            ('Are the rivals real players?',
+             'No. You race computer-controlled couriers and a ghost of your own best run, so you can play any time, even offline.'),
+            ('Is Turbo Courier 3D free, and does it work offline?',
+             'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
+        ],
+    },
 }
