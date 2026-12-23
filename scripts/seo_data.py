@@ -408,4 +408,21 @@ APPS = {
              'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. From level 6, a short ad may appear between levels, after every second level and at most once every 90 seconds. Reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
         ],
     },
+    'fruitclash': {
+        'title': 'Fruit Clash – Drop & Merge Fruit Puzzle Game',
+        'description': ('Drop kawaii 3D fruits, merge two of a kind and grow the giant watermelon. '
+                        'Classic, Blitz, Zen and a Daily Challenge, with boosters and themes. Offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Drop, merge and grow the giant watermelon',
+        'faq': [
+            ('How do you play Fruit Clash?',
+             'Move the dropper and let go to drop a fruit into the container. When two of the same fruit touch, they merge into the next, bigger fruit. Keep merging to reach the watermelon and beyond, and keep the pile below the top line: if fruits stay above it, the game is over.'),
+            ('What game modes are there?',
+             'Classic, where you play until the container overflows; Blitz, a 90-second race for points; Zen, with no game over because the top of the container clears itself; and a Daily Challenge with a new setup and goal every day.'),
+            ('What are boosters?',
+             'Shake jostles every fruit in the container, Bomb clears the smaller fruits around the spot you tap, and Upgrade turns a fruit into the next one. You start with two of each, and when you run out you can watch a short video for a free one or get more in the Booster Starter Pack.'),
+            ('Is Fruit Clash free, and does it work offline?',
+             'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear when you leave the game-over screen, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
+        ],
+    },
 }

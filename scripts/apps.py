@@ -25,4 +25,5 @@ APPS = [
     ('cubevolley', 'Cube Volley', 'com.cubevolley.game', 'https://ultimateplaystudio.com/cubevolley/privacy/', False),
     ('citytourrunner', 'City Tour Runner', 'com.citytourrunner.game', 'https://ultimateplaystudio.com/citytourrunner/privacy/', False),
     ('villatilematch', 'Villa Tile Match', 'com.villatilematch.game', 'https://ultimateplaystudio.com/villatilematch/privacy/', False),
+    ('fruitclash', 'Fruit Clash', 'com.fruitclash.game', 'https://ultimateplaystudio.com/fruitclash/privacy/', False),
 ]

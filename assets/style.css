@@ -52,6 +52,8 @@
   --citytourrunner-2: #be185d;
   --villatilematch: #b4501f;
   --villatilematch-2: #0e6e8c;
+  --fruitclash: #c2264a;
+  --fruitclash-2: #2e7d32;
   --fruitclash: #be123c;
   --fruitclash-2: #15803d;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
@@ -111,6 +113,8 @@
   --citytourrunner-2: #ff7ac0;
   --villatilematch: #ff9f6b;
   --villatilematch-2: #5fd0f0;
+  --fruitclash: #ff7a93;
+  --fruitclash-2: #7ddc6a;
   --fruitclash: #ff6b81;
   --fruitclash-2: #5ee089;
     --shadow: none;
@@ -170,6 +174,8 @@
   --citytourrunner-2: #ff7ac0;
   --villatilematch: #ff9f6b;
   --villatilematch-2: #5fd0f0;
+  --fruitclash: #ff7a93;
+  --fruitclash-2: #7ddc6a;
   --fruitclash: #ff6b81;
   --fruitclash-2: #5ee089;
   --shadow: none;
@@ -349,6 +355,7 @@ a { color: inherit; }
 .cubevolley { --accent: var(--cubevolley); --accent-2: var(--cubevolley-2); }
 .citytourrunner { --accent: var(--citytourrunner); --accent-2: var(--citytourrunner-2); }
 .villatilematch { --accent: var(--villatilematch); --accent-2: var(--villatilematch-2); }
+.fruitclash { --accent: var(--fruitclash); --accent-2: var(--fruitclash-2); }
 .fruitclash { --accent: var(--fruitclash); --accent-2: var(--fruitclash-2); }
 
 /* Buttons */
