@@ -391,4 +391,21 @@ APPS = {
              'Yes. It is free to play and needs no account. You can play offline; ads and purchases need a connection. A short ad may appear after every third run, at most once every two minutes, and reward videos play only when you choose one. There are no banner ads, and a one-time Remove Ads purchase turns off the full-screen ads.'),
         ],
     },
+    'villatilematch': {
+        'title': 'Villa Tile Match – Relaxing Triple Tile Puzzle Game',
+        'description': ('Match three tiles to clear layered boards across 60 levels in seven destinations, '
+                        'then decorate your Mediterranean villa. Daily gifts, Zen mode, offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Match three tiles and decorate your seaside villa',
+        'faq': [
+            ('How do you play Villa Tile Match?',
+             'Tap a tile to move it to your tray. Collect three of the same tile and they clear. Free the tiles on top to reveal the ones beneath, and empty the board before the tray fills up. Quick matches build combos and fill the Fever bar.'),
+            ('How many levels are there?',
+             'Sixty hand-crafted levels on a map across seven destinations: Mediterranean Terrace, Kyoto Tea Garden, Parisian Café, Amalfi Sunset, Kyoto Moon Garden, Paris Grand Boulevard and the Riviera Grand Tour. Encore tours keep going after level 60, and Zen mode lets you play with no pressure.'),
+            ('What is there to do every day?',
+             'A daily login gift on a seven-day calendar, a free spin of the lucky wheel, a Daily Challenge with streak rewards, and a Star Chest that opens as you earn stars. Coins you win pay for villa decorations and tile skins.'),
+            ('Is Villa Tile Match free, and does it work offline?',
+             'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. From level 6, a short ad may appear between levels, after every second level and at most once every 90 seconds. Reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
+        ],
+    },
 }
