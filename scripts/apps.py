@@ -27,4 +27,5 @@ APPS = [
     ('villatilematch', 'Villa Tile Match', 'com.villatilematch.game', 'https://ultimateplaystudio.com/villatilematch/privacy/', False),
     ('fruitclash', 'Fruit Clash', 'com.fruitclash.game', 'https://ultimateplaystudio.com/fruitclash/privacy/', False),
     ('splashblaster', 'Splash Blaster', 'com.splashblaster.game', 'https://ultimateplaystudio.com/splashblaster/privacy/', False),
+    ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', False),
 ]

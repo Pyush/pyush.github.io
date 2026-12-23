@@ -442,4 +442,20 @@ APPS = {
              'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear when you move on to the next level, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases are Remove Ads, the VIP Pass and two coin packs.'),
         ],
     },
+    'coilclash': {
+        'title': 'Coil Clash – 3D Snake Arena Battle',
+        'description': 'Swipe to steer, eat to grow and devour smaller rivals in a 3D snake arena. Four modes, arena bosses, skins and daily quests. Offline.',
+        'category': 'GameApplication', 'genre': 'Arcade',
+        'share': 'Eat, grow and devour your rivals',
+        'faq': [
+            ('How do you play Coil Clash?',
+             'Swipe anywhere to steer your snake and eat pickups to raise your Power. Run into rivals with less Power to devour them, stay away from stronger ones, and hold Boost to speed up. Boosting uses stamina, which refills over time.'),
+            ('What are the four game modes?',
+             'Classic is a two and a half minute match with a boss. Endless has no clock. Boss Rush brings the boss in fast and angry. Time Attack gives you 90 seconds to grow as much as you can, with no boss.'),
+            ('Are the rivals real players?',
+             'No. Every rival is controlled by the game, so you can play any time, even offline.'),
+            ('Is Coil Clash free, and does it work offline?',
+             'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear after a match, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases are Remove Ads, the VIP Boss skin and three coin packs.'),
+        ],
+    },
 }
