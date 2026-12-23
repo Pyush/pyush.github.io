@@ -425,4 +425,21 @@ APPS = {
              'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear when you leave the game-over screen, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
         ],
     },
+    'splashblaster': {
+        'title': 'Splash Blaster – 3D Waterpark Puzzle-Shooter',
+        'description': ('Aim your water blaster, bounce shots off the pool walls and match colours to set off '
+                        'splash chains. Boosters, three pools and a Daily Pool Party. Offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Aim, bounce and set off big splash chains',
+        'faq': [
+            ('How do you play Splash Blaster?',
+             'Drag to aim the water blaster and let go to shoot. Hit a block that matches the colour of your shot and it pops along with every connected block of the same colour. Hit a different colour and that block takes the colour of your shot. Clear the board before you run out of shots or the blocks reach the danger line.'),
+            ('What are boosters?',
+             'Color Swap switches to your next colour, Mega Bomb blasts an area of blocks, and Rainbow Cannon pops blocks of any colour. You start with a few of each, and when you have none left you can watch a short video for a free one.'),
+            ('What is in the VIP Pass?',
+             'The VIP Pass is a one-time purchase, not a subscription. It turns off the full-screen ads between levels, unlocks the Golden Turbo blaster skin and gives you 1,000 coins.'),
+            ('Is Splash Blaster free, and does it work offline?',
+             'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear when you move on to the next level, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases are Remove Ads, the VIP Pass and two coin packs.'),
+        ],
+    },
 }
