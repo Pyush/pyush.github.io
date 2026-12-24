@@ -29,4 +29,5 @@ APPS = [
     ('splashblaster', 'Splash Blaster', 'com.splashblaster.game', 'https://ultimateplaystudio.com/splashblaster/privacy/', False),
     ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', False),
     ('turbocourier', 'Turbo Courier 3D', 'com.turbocourier3d.game', 'https://ultimateplaystudio.com/turbocourier/privacy/', False),
+    ('tinysiege', 'Tiny Siege 3D', 'com.tinysiege.game', 'https://ultimateplaystudio.com/tinysiege/privacy/', False),
 ]

@@ -474,4 +474,20 @@ APPS = {
              'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
         ],
     },
+    'tinysiege': {
+        'title': 'Tiny Siege 3D – Catapult Castle Game',
+        'description': 'Aim your catapult, topple fortresses and shatter the crystals inside. 100 levels in 12 lands, plus a fortress editor. No ads, plays offline.',
+        'category': 'GameApplication', 'genre': 'Action',
+        'share': 'Aim. Fire. Topple the fortress.',
+        'faq': [
+            ('How do you play Tiny Siege 3D?',
+             'Drag down to aim your catapult and let go to fire. Break every crystal in the fortress before you run out of shots. The fewer shots you use, the more stars you earn.'),
+            ('What kinds of ammunition are there?',
+             'Boulders are free and always available. Fire bombs explode on impact, and split shots break into three rocks. TNT barrels inside a fortress explode when you hit them.'),
+            ('How many levels are there?',
+             '100 levels across 12 lands, plus a new Daily Siege every day and a fortress editor where you build and test your own.'),
+            ('Is Tiny Siege 3D free, and does it work offline?',
+             'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
+        ],
+    },
 }

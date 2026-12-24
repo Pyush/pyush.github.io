@@ -62,6 +62,8 @@
   --coilclash-2: #4a45b5;
   --turbocourier: #a34700;
   --turbocourier-2: #0b6b8a;
+  --tinysiege: #1a5fb4;
+  --tinysiege-2: #9a4a00;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
 }
 @media (prefers-color-scheme: dark) {
@@ -129,6 +131,8 @@
   --coilclash-2: #a9a4ff;
   --turbocourier: #ffb454;
   --turbocourier-2: #6fdcff;
+  --tinysiege: #7dbdff;
+  --tinysiege-2: #ffc14d;
     --shadow: none;
   }
 }
@@ -196,6 +200,8 @@
   --coilclash-2: #a9a4ff;
   --turbocourier: #ffb454;
   --turbocourier-2: #6fdcff;
+  --tinysiege: #7dbdff;
+  --tinysiege-2: #ffc14d;
   --shadow: none;
 }
 
@@ -378,6 +384,7 @@ a { color: inherit; }
 .splashblaster { --accent: var(--splashblaster); --accent-2: var(--splashblaster-2); }
 .coilclash { --accent: var(--coilclash); --accent-2: var(--coilclash-2); }
 .turbocourier { --accent: var(--turbocourier); --accent-2: var(--turbocourier-2); }
+.tinysiege { --accent: var(--tinysiege); --accent-2: var(--tinysiege-2); }
 
 /* Buttons */
 .btn {
