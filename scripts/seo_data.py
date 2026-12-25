@@ -506,4 +506,20 @@ APPS = {
              'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
         ],
     },
+    'pawsandsuds': {
+        'title': 'Paws & Suds 3D – Pet Grooming Salon Game',
+        'description': 'Wash muddy puppies, kittens and bunnies, blow-dry them fluffy, dress them up and snap the makeover. Grow your own cozy pet salon. Free to play.',
+        'category': 'GameApplication', 'genre': 'Simulation',
+        'share': 'Wash, fluff, dress up. Run a cozy pet salon.',
+        'faq': [
+            ('How do you play Paws & Suds 3D?',
+             'Pick a muddy pet, then use the soap, shower, brush and dryer by dragging on its fur. When it is clean and fluffy, dress it up and take a photo. Each visit earns coins and stars for your salon.'),
+            ('Which pets can I groom?',
+             'Golden Puppy, Fluffy Corgi, Calico Kitten and Lop Bunny. The Royal Poodle and the Show Cat visit as VIP guests.'),
+            ('Is Paws & Suds 3D free?',
+             'Yes, it is free to play. It has ads and optional in-app purchases: coin and gem packs, No More Ads, the Royal Pet Pack and a monthly VIP Groomer Pass.'),
+            ('Can I play offline?',
+             'Yes. Grooming, dress-up and upgrades work without internet, and your progress stays on your device. Ads and purchases need a connection.'),
+        ],
+    },
 }

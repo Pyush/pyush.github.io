@@ -66,6 +66,8 @@
   --tinysiege-2: #9a4a00;
   --dominorush: #b8430f;
   --dominorush-2: #6d3bb5;
+  --pawsandsuds: #b8326a;
+  --pawsandsuds-2: #0b6f74;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
 }
 @media (prefers-color-scheme: dark) {
@@ -137,6 +139,8 @@
   --tinysiege-2: #ffc14d;
   --dominorush: #ffa85c;
   --dominorush-2: #c9a5ff;
+  --pawsandsuds: #ff9ec4;
+  --pawsandsuds-2: #7fe0d6;
     --shadow: none;
   }
 }
@@ -208,6 +212,8 @@
   --tinysiege-2: #ffc14d;
   --dominorush: #ffa85c;
   --dominorush-2: #c9a5ff;
+  --pawsandsuds: #ff9ec4;
+  --pawsandsuds-2: #7fe0d6;
   --shadow: none;
 }
 
@@ -392,6 +398,7 @@ a { color: inherit; }
 .turbocourier { --accent: var(--turbocourier); --accent-2: var(--turbocourier-2); }
 .tinysiege { --accent: var(--tinysiege); --accent-2: var(--tinysiege-2); }
 .dominorush { --accent: var(--dominorush); --accent-2: var(--dominorush-2); }
+.pawsandsuds { --accent: var(--pawsandsuds); --accent-2: var(--pawsandsuds-2); }
 
 /* Buttons */
 .btn {
