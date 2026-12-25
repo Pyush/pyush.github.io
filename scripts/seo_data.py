@@ -490,4 +490,20 @@ APPS = {
              'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
         ],
     },
+    'dominorush': {
+        'title': 'Domino Rush 3D – Chain Reaction Puzzle',
+        'description': 'Fill the gaps, launch the marble and watch the whole domino chain fall. 20 hand-made tables, a daily table and a sandbox. No ads, plays offline.',
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Fill the gaps. Launch. Watch it all fall.',
+        'faq': [
+            ('How do you play Domino Rush 3D?',
+             'Each table has gaps in its domino line. Drag your finger to lay the missing dominoes, fit the bridges and rails, then launch the marble. Knock down every star to win.'),
+            ('How do I earn three stars?',
+             'Win on your first launch. A second try earns two stars and later tries earn one. You can replay any level you have cleared to improve.'),
+            ('Can I build my own domino runs?',
+             'Yes. The sandbox opens after level 5. Draw your own lines, launch them, and your layout is kept for next time.'),
+            ('Is Domino Rush 3D free, and does it work offline?',
+             'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
+        ],
+    },
 }
