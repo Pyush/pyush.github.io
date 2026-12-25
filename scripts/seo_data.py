@@ -522,4 +522,20 @@ APPS = {
              'Yes. Grooming, dress-up and upgrades work without internet, and your progress stays on your device. Ads and purchases need a connection.'),
         ],
     },
+    'zerogflip': {
+        'title': 'Zero-G Flip 3D – Gravity Runner Game in Space',
+        'description': 'Tap to flip gravity, swipe to dodge lasers and sprint through an endless space station in this 3D runner. Works offline. Free to play.',
+        'category': 'GameApplication', 'genre': 'Action',
+        'share': 'Flip gravity. Dodge lasers. Keep running.',
+        'faq': [
+            ('How do you play Zero-G Flip 3D?',
+             'Your astronaut runs on their own. Tap to flip gravity and land on the ceiling, and swipe left or right to change lane. Dodge the hazards, collect energy cores and fly through warp rings to build your multiplier up to x8.'),
+            ('What is 4-way gravity?',
+             'Further into a run, some sectors have four surfaces to run on. There, each tap turns the world 90 degrees and moves you to the next wall.'),
+            ('Is Zero-G Flip 3D free?',
+             'Yes, it is free to play. It has ads and optional in-app purchases: core packs, Remove Ads, the Commander bundle and a monthly VIP Pass.'),
+            ('Can I play offline?',
+             'Yes. Runs, missions, the Daily Sector and upgrades work without internet, and your progress stays on your device. Ads and purchases need a connection.'),
+        ],
+    },
 }
