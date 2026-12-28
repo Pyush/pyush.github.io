@@ -538,4 +538,20 @@ APPS = {
              'Yes. Runs, missions, the Daily Sector and upgrades work without internet, and your progress stays on your device. Ads and purchases need a connection.'),
         ],
     },
+    'pocketgolf': {
+        'title': 'Pocket Golf Odyssey – 3D Mini Golf on Sky Islands',
+        'description': 'Putt past windmills, through portals and over lava in this 3D mini golf game on floating islands. Daily trick shots, plays offline.',
+        'category': 'GameApplication', 'genre': 'Sports',
+        'share': 'Mini golf on floating islands.',
+        'faq': [
+            ('How do you play Pocket Golf Odyssey?',
+             'Drag back from the ball to aim and set the power, then let go. You can also set the slider and press Power Shot. Swipe anywhere else to turn your aim. Finish each hole in as few strokes as you can to earn up to three stars.'),
+            ('How many holes are there?',
+             'The Sky Tour has nine holes across Cloud Meadows, Ancient Ruins and Volcano Peaks. On top of that, a daily trick shot is played on one of three snowy holes.'),
+            ('Do I play against real people?',
+             'No. The rivals in the 1v1 Shootout and on the daily board are played by the computer, so there is no chat and no waiting for an opponent.'),
+            ('Is Pocket Golf Odyssey free, and does it work offline?',
+             'Yes. It is free to play, with ads and optional in-app purchases, and needs no account. Every hole works offline; ads and purchases need a connection.'),
+        ],
+    },
 }

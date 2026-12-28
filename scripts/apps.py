@@ -33,4 +33,5 @@ APPS = [
     ('dominorush', 'Domino Rush 3D', 'com.ultimateplaystudio.dominorush', 'https://ultimateplaystudio.com/dominorush/privacy/', False),
     ('pawsandsuds', 'Paws &amp; Suds 3D', 'com.pawsandsuds.game', 'https://ultimateplaystudio.com/pawsandsuds/privacy/', False),
     ('zerogflip', 'Zero-G Flip 3D', 'com.zerogflip3d.game', 'https://ultimateplaystudio.com/zerogflip/privacy/', False),
+    ('pocketgolf', 'Pocket Golf Odyssey', 'com.pocketgolfodyssey.game', 'https://ultimateplaystudio.com/pocketgolf/privacy/', False),
 ]
