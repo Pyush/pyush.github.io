@@ -487,7 +487,7 @@ APPS = {
             ('How many levels are there?',
              '100 levels across 12 lands, plus a new Daily Siege every day and a fortress editor where you build and test your own.'),
             ('Is Tiny Siege 3D free, and does it work offline?',
-             'Yes. It is free to play, with ads and no in-app purchases, and needs no account. You can play every level offline; ads need a connection.'),
+             'Yes. It is free to play, with ads and optional in-app purchases, and needs no account. You can play every level offline; ads and purchases need a connection.'),
         ],
     },
     'dominorush': {
