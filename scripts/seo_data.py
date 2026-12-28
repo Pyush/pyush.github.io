@@ -476,7 +476,7 @@ APPS = {
     },
     'tinysiege': {
         'title': 'Tiny Siege 3D – Catapult Castle Game',
-        'description': 'Aim your catapult, topple fortresses and shatter the crystals inside. 100 levels in 12 lands, plus a fortress editor. No ads, plays offline.',
+        'description': 'Aim your catapult, topple fortresses and shatter the crystals inside. 100 levels in 12 lands, plus a fortress editor. Free, plays offline.',
         'category': 'GameApplication', 'genre': 'Action',
         'share': 'Aim. Fire. Topple the fortress.',
         'faq': [
@@ -487,7 +487,7 @@ APPS = {
             ('How many levels are there?',
              '100 levels across 12 lands, plus a new Daily Siege every day and a fortress editor where you build and test your own.'),
             ('Is Tiny Siege 3D free, and does it work offline?',
-             'Yes. It is free to play, has no ads or in-app purchases, needs no account and works fully offline.'),
+             'Yes. It is free to play, with ads and no in-app purchases, and needs no account. You can play every level offline; ads need a connection.'),
         ],
     },
     'dominorush': {
