@@ -575,7 +575,7 @@ APPS = {
     },
     'carromroyale': {
         'title': 'Carrom Royale – Carrom Board Game',
-        'description': 'Play carrom against the computer, or with two or four players on one phone. Classic and Freestyle rules, a Pro board, and online matches with a friend.',
+        'description': 'Play carrom against the computer, or with two or four players on one phone. Classic and Freestyle rules, a Pro board, and online matches with friends or random opponents.',
         'category': 'GameApplication', 'genre': 'Board',
         'share': 'Classic carrom, alone or with friends.',
         'faq': [
@@ -584,9 +584,9 @@ APPS = {
             ('What are the Classic and Freestyle rules?',
              'In Classic you pocket all the coins of your colour, and the queen must be covered by pocketing one of your own coins. In Freestyle any coin scores: 20 points for white, 10 for black and 50 for the queen.'),
             ('Can I play with friends?',
-             'Yes. On one phone, two players can take turns or four can play Doubles in two teams. Online, create a room and send its code to a friend to play on two phones.'),
+             'Yes. On one phone, two players can take turns or four can play Doubles in two teams. Online, create a room and send its code to a friend, or find a random opponent.'),
             ('Is Carrom Royale free, and does it work offline?',
-             'Yes. It is free, with no ads and no in-app purchases. Everything except online friend matches works offline, and there is no sign-up.'),
+             'Yes. It is free, with no ads and no in-app purchases. Everything except online matches works offline, and there is no sign-up.'),
         ],
     },
 }
