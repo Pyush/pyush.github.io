@@ -122,6 +122,14 @@
       "category": "games"
     },
     {
+      "id": "com.splashblaster.game",
+      "name": "Splash Blaster",
+      "subtitle": "Color Puzzle-Shooter",
+      "tagline": "Bounce water shots off the pool walls and match colours for big splash chains. Plays offline.",
+      "icon": "https://ultimateplaystudio.com/assets/splashblaster-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.coilclash.game",
       "name": "Coil Clash",
       "subtitle": "3D Snake Arena",
