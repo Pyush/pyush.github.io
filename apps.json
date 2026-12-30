@@ -90,6 +90,38 @@
       "category": "games"
     },
     {
+      "id": "com.cubevolley.game",
+      "name": "Cube Volley",
+      "subtitle": "Voxel Blaster Puzzle",
+      "tagline": "Send colour-matched blaster bots to shoot spinning voxel sculptures apart.",
+      "icon": "https://ultimateplaystudio.com/assets/cubevolley-icon.png",
+      "category": "games"
+    },
+    {
+      "id": "com.villatilematch.game",
+      "name": "Villa Tile Match",
+      "subtitle": "Triple Tile Puzzle",
+      "tagline": "Match three tiles to clear the board and decorate a sunny Mediterranean villa.",
+      "icon": "https://ultimateplaystudio.com/assets/villatilematch-icon.png",
+      "category": "games"
+    },
+    {
+      "id": "com.fruitclash.game",
+      "name": "Fruit Clash",
+      "subtitle": "Drop & Merge Puzzle",
+      "tagline": "Drop and merge kawaii 3D fruits to grow the giant watermelon. Plays offline.",
+      "icon": "https://ultimateplaystudio.com/assets/fruitclash-icon.png",
+      "category": "games"
+    },
+    {
+      "id": "com.busjamescape.game",
+      "name": "Bus Jam Escape",
+      "subtitle": "Traffic Puzzle",
+      "tagline": "Clear the parking jam and match bus colours to passengers: 50 levels and a Daily Jam.",
+      "icon": "https://ultimateplaystudio.com/assets/busjamescape-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
