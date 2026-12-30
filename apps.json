@@ -122,6 +122,14 @@
       "category": "games"
     },
     {
+      "id": "com.coilclash.game",
+      "name": "Coil Clash",
+      "subtitle": "3D Snake Arena",
+      "tagline": "Swipe to steer, eat to grow and devour smaller rivals in a 3D snake arena. Plays offline.",
+      "icon": "https://ultimateplaystudio.com/assets/coilclash-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",

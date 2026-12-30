@@ -28,7 +28,7 @@ APPS = [
     ('fruitclash', 'Fruit Clash', 'com.fruitclash.game', 'https://ultimateplaystudio.com/fruitclash/privacy/', True),
     ('busjamescape', 'Bus Jam Escape', 'com.busjamescape.game', 'https://ultimateplaystudio.com/busjamescape/privacy/', True),
     ('splashblaster', 'Splash Blaster', 'com.splashblaster.game', 'https://ultimateplaystudio.com/splashblaster/privacy/', False),
-    ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', False),
+    ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', True),
     ('turbocourier', 'Turbo Courier 3D', 'com.turbocourier3d.game', 'https://ultimateplaystudio.com/turbocourier/privacy/', False),
     ('tinysiege', 'Tiny Siege 3D', 'com.tinysiege.game', 'https://ultimateplaystudio.com/tinysiege/privacy/', False),
     ('dominorush', 'Domino Rush 3D', 'com.dominorush.game', 'https://ultimateplaystudio.com/dominorush/privacy/', False),
