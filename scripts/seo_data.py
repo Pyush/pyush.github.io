@@ -586,7 +586,7 @@ APPS = {
             ('Can I play with friends?',
              'Yes. On one phone, two players can take turns or four can play Doubles in two teams. Online, create a room and send its code to a friend, or find a random opponent.'),
             ('Is Carrom Royale free, and does it work offline?',
-             'Yes. It is free, with no ads and no in-app purchases. Everything except online matches works offline, and there is no sign-up.'),
+             'Yes. It is free to play, with some ads and optional purchases. Everything except online matches works offline, and there is no sign-up.'),
         ],
     },
 }

@@ -75,6 +75,9 @@
           <li><a href="#online">Online matches</a></li>
           <li><a href="#keep">How long online information is kept</a></li>
           <li><a href="#chat">Quick chat</a></li>
+          <li><a href="#ads">Advertising (Unity LevelPlay)</a></li>
+          <li><a href="#choices">Your ad choices</a></li>
+          <li><a href="#purchases">In-app purchases</a></li>
           <li><a href="#permissions">Device permissions</a></li>
           <li><a href="#links">Links and Google Play</a></li>
           <li><a href="#children">Children's privacy</a></li>
@@ -88,11 +91,11 @@
 
       <h2 id="short">1. In short</h2>
       <ul>
-        <li>Matches against the computer and matches on one phone work offline and send nothing.</li>
+        <li>Matches against the computer and matches on one phone work offline. The matches themselves send nothing, but if you are connected, the game also loads ads and store prices.</li>
         <li>If you choose <strong>Online</strong> to play a friend or a random opponent, the game sends a random ID, a name and your moves through Google Firebase, so that both phones show the same match. Friends see your player name. Random opponents see only a made-up name, such as "Player 4821".</li>
-        <li>There is no sign-up, and no ads, in-app purchases, analytics or tracking. We do not sell information.</li>
+        <li>The game shows ads and offers optional purchases. For these, our ad partners, Google Play and Unity receive information such as your device's advertising ID and approximate location, never your precise location. There is no sign-up, and the game has no analytics of its own.</li>
         <li>Your progress, coins and items stay on your device, and in your own device backup if you have one.</li>
-        <li>The welcome screen links to this policy and our <a href="../terms/">Terms &amp; Conditions</a> and asks you to accept them before you play.</li>
+        <li>The welcome screen links to this policy and our <a href="../terms/">Terms &amp; Conditions</a> and asks you to accept them before you play. The game does not contact our ad partners, Google's privacy form or the store before you accept.</li>
       </ul>
 
       <h2 id="store">2. Information kept on your device</h2>
@@ -101,21 +104,23 @@
         <li>the player name you type, if you change it. It does not have to be your real name;</li>
         <li>your level, trophies, matches, wins and streaks;</li>
         <li>your coins, gems, strikers, coin sets and boards;</li>
-        <li>your quests, and the dates of your last daily reward and free spin;</li>
+        <li>your quests, and the dates of your last daily reward, free spin and reward ads;</li>
         <li>your settings for sound, vibration, controls and the Pro board, and which version of the terms you accepted;</li>
+        <li>which permanent products you own, and the store's reference numbers for your purchases, so that a purchase is never given to you twice;</li>
+        <li>your ad privacy choices, and how many matches you have finished since the last ad;</li>
         <li>if you have used online play, a sign-in key for your random ID.</li>
       </ul>
-      <p>Only your player name and the random ID are used online, and your player name is sent only in friend matches. The rest is not sent to us. If device backup is on, your device may save a copy to your own Google account under Google's terms.</p>
+      <p>Only your player name and the random ID are used online, and your player name is sent only in friend matches. The rest is not sent to us. Our ad partners can read your ad privacy choices. If device backup is on, your device may save a copy to your own Google account under Google's terms.</p>
 
       <h2 id="online">3. Online matches</h2>
-      <p>The game goes online only when you create a room, join one, or search for a random opponent. It then sends:</p>
+      <p>The game uses our match service only when you create a room, join one, or search for a random opponent. It then sends:</p>
       <ul>
         <li><strong>a name</strong>. In a friend match this is your player name, which your friend sees, so please use a nickname and not your full name. For a random opponent the game makes up a new name, such as "Player 4821", for each search, and your player name is not sent;</li>
         <li><strong>a random ID</strong> from an anonymous Firebase account, created the first time you play online. It tells the two players apart and is not linked to your email address, phone number or Google account;</li>
         <li><strong>the match</strong>: the room code and rules, each shot, where the coins stop, the ready-made chat messages you send, and the times that show whether you are still connected.</li>
       </ul>
       <p>Before your friend joins, anyone who has the room code can open the room and see the host's player name. Once two players are in, only those two can see the match through the game. We can also see rooms in our Firebase console, and use that only to run online play, fix problems and answer requests.</p>
-      <p>While you search for a random opponent, your room code and the time you were last seen are on a waiting list, with the rules and board you chose. Copies of the game that are also searching can read that list to join you. You are taken off it when a match starts or you stop searching. If nobody is free, the game says so and starts a match against the computer, which sends nothing.</p>
+      <p>While you search for a random opponent, your room code and the time you were last seen are on a waiting list, with the rules and board you chose. Copies of the game that are also searching can read that list to join you. You are taken off it when a match starts or you stop searching. If nobody is free, the game says so and starts a match against the computer, which is not sent to our match service.</p>
       <p>We use this information only to provide online matches and keep them secure. Google provides Firebase for us and handles the information on our behalf. As with any internet connection, Firebase also receives your IP address and basic details about the app or device making the connection, which Google uses for security and to run the service. Information is encrypted while it is sent and when it is stored. Our match database is in Singapore, and Firebase handles sign-in in the United States, so your information may be processed outside your country. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
       <p>The "Send code" button opens your device's own sharing list. You choose the app and the person, and we do not see who you send it to.</p>
 
@@ -129,32 +134,48 @@
       <h2 id="chat">5. Quick chat</h2>
       <p>The chat button shows ready-made phrases and emojis. You cannot type your own messages. In an online match they are sent to the other player as part of the match. In other matches they are not sent anywhere.</p>
 
-      <h2 id="permissions">6. Device permissions</h2>
-      <p>The game uses internet access, for online matches only, and vibration, which you can turn off in the pause menu. It does not request access to your location, contacts, camera, microphone, photos or files, and it does not send notifications.</p>
+      <h2 id="ads">6. Advertising (Unity LevelPlay)</h2>
+      <p><strong>Where ads appear:</strong> after your first five matches, a full-screen ad may appear when you go from the result screen to the lobby, at most once every three matches and once every five minutes. It never appears during a match or after a match with a friend. Reward videos play only when you choose to watch one: to double the coins from a match, for an extra spin, or for free coins. There are no banner ads. The optional Remove ads purchase turns off the full-screen ads; reward videos stay available if you want them.</p>
+      <p><strong>Who serves the ads:</strong> ads are delivered through <a href="https://unity.com/products/mediation">Unity LevelPlay</a>, an ad mediation service from Unity Technologies, which may pass ad requests to the advertising networks it works with, such as Unity Ads and Google AdMob.</p>
+      <p><strong>What they may collect:</strong> these services may collect your IP address (which can indicate a general location), your device's advertising ID and other device or account identifiers (Google may recognise the Google account signed in on your device), device and network information (such as model, operating system, language and connection type), how you interact with ads (views, taps, video completion), when and how long you use the game, in-app purchase history, and diagnostic information. They use this to deliver, measure and, where allowed, personalise ads, for analytics, and to prevent fraud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
-      <h2 id="links">7. Links and Google Play</h2>
+      <h2 id="choices">7. Your ad choices</h2>
+      <ul>
+        <li><strong>EEA, UK and Switzerland:</strong> before any ad is requested, a form from Google asks whether our ad partners may use your information, and lists those partners. You can say no and still play. Ads you then see are not personalised. You can change your answer at any time in Profile &gt; Ad privacy choices. To show the form and remember your answer, Google receives your IP address and basic device information, and your answer is stored on your device for our ad partners to read.</li>
+        <li><strong>US states:</strong> turn on Profile &gt; Don't sell or share my data to opt out of the "sale" or "sharing" of your information for personalised advertising. The game passes your choice to our ad partners. The switch is available to everyone, wherever you live.</li>
+        <li><strong>Android:</strong> you can delete your advertising ID or opt out of ad personalisation in Android's settings.</li>
+      </ul>
+
+      <h2 id="purchases">8. In-app purchases</h2>
+      <p>Remove ads, the Starter pack and gem packs are sold through Google Play. Google processes your payment under its own terms and privacy policy; we never see your card or payment details. The game receives only confirmation of each purchase, with the store's reference number, so it can give you what you bought. Remove ads and the Starter pack's board come back by themselves after you reinstall with the same Google account. Gems and coins do not, because they are kept only on your device.</p>
+      <p>Purchases run through Unity's in-app purchasing service, which may send Unity information about the store session and your purchases (such as the product, price, currency and result), device and other identifiers, your approximate location (not your precise location), and crash, diagnostic and performance data. Unity uses this to provide and improve the purchase service and for analytics, as described in the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
+
+      <h2 id="permissions">9. Device permissions</h2>
+      <p>The game and its ad and purchase libraries use internet and network-state access, the advertising ID and ad services of your device, Google Play billing, and vibration, which you can turn off in the pause menu. It does not request access to your location, contacts, camera, microphone, photos or files, and it does not send notifications.</p>
+
+      <h2 id="links">10. Links and Google Play</h2>
       <p>The privacy policy and terms buttons in the game open these pages in your web browser. These pages have no ads or analytics. They are hosted on GitHub Pages, and GitHub may log your IP address when you open them, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Google Play, where you get the game, handles information about downloads, ratings and crashes under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. It may show us statistics and crash reports, which do not identify you to us.</p>
 
-      <h2 id="children">8. Children's privacy</h2>
+      <h2 id="children">11. Children's privacy</h2>
       <p>Carrom Royale is a general-audience game and is not directed at children under 13. We do not knowingly collect personal information from children under 13. Online matches have no typed chat. Friends join with a room code, and random opponents see only a made-up name. If you are a parent or guardian, please help your child choose a nickname that does not identify them. If you think a child has sent us personal information, or you have a question, contact us at <a href="mailto:androidpyus@gmail.com">androidpyus@gmail.com</a>.</p>
 
-      <h2 id="sharing">9. Sharing</h2>
-      <p>We do not sell your information or share it for advertising. In an online match, the other player sees your moves, your ready-made chat messages, and your player name (friend matches) or a made-up name (random opponents). Google handles online information for us through Firebase, as described above. We may also disclose information if the law requires it.</p>
+      <h2 id="sharing">12. Sharing</h2>
+      <p>We share information with Unity, our ad partners and Google for ads and purchases, as described above. We do not sell personal information for money. Where a US state law treats sharing data for personalised ads as a "sale" or "sharing", you can opt out as described in section 7. In the EEA, the UK and Switzerland we rely on your consent for personalised ads and for storing or reading information on your device for advertising, on legitimate interests for diagnostics, security and preventing fraud, and on performing our contract with you to run the game and deliver purchases. Our partners may process information outside your country under their own safeguards. In an online match, the other player sees your moves, your ready-made chat messages, and your player name (friend matches) or a made-up name (random opponents). Google handles online information for us through Firebase, as described above. We may also disclose information if the law requires it.</p>
 
-      <h2 id="rights">10. Your rights</h2>
-      <p>Depending on where you live, you may have the right to access, correct, delete or object to the use of your information, and to complain to your data-protection authority. You can play without going online, in which case we hold nothing about you from the game. Online information is not linked to your email address or real identity, so to find a room we need its code, and your player name if possible. If you email us, we use your message only to answer you, and you can ask us to delete it. Write to <a href="mailto:androidpyus@gmail.com">androidpyus@gmail.com</a> with any request.</p>
+      <h2 id="rights">13. Your rights</h2>
+      <p>Depending on where you live, you may have the right to access, correct, delete or object to the use of your information, and to complain to your data-protection authority. You can withdraw your ad consent as described in section 7. If you do not play online matches, we hold nothing about you from the game. For information held by our ad partners, see their privacy policies linked on this page. Online information is not linked to your email address or real identity, so to find a room we need its code, and your player name if possible. If you email us, we use your message only to answer you, and you can ask us to delete it. Write to <a href="mailto:androidpyus@gmail.com">androidpyus@gmail.com</a> with any request.</p>
 
-      <h2 id="delete">11. Deleting your data</h2>
+      <h2 id="delete">14. Deleting your data</h2>
       <ul>
         <li>Uninstalling the game, or clearing its storage in Android's settings, removes everything it keeps on your device, including your progress and the sign-in key for your random ID.</li>
         <li>To have a room deleted, email <a href="mailto:androidpyus@gmail.com">androidpyus@gmail.com</a> with the room code. Otherwise online information is deleted as described in <a href="#keep">section 4</a>.</li>
         <li>A backup in your Google account can be deleted in that account's settings.</li>
       </ul>
 
-      <h2 id="changes">12. Changes to this policy</h2>
-      <p>We may update this policy from time to time. If a later version of the game adds features that use more information, such as ads or in-app purchases, we will update this page before that version is released, with a new "Last updated" date. If a change needs your agreement, the game asks you again.</p>
+      <h2 id="changes">15. Changes to this policy</h2>
+      <p>We may update this policy from time to time. If a later version of the game adds features that use more information, we will update this page before that version is released, with a new "Last updated" date. If a change needs your agreement, the game asks you again.</p>
 
-      <h2 id="contact">13. Contact us</h2>
+      <h2 id="contact">16. Contact us</h2>
       <p>Questions about this policy or your data: <a href="mailto:androidpyus@gmail.com">androidpyus@gmail.com</a></p>
       <p>See also: <a href="../terms/">Terms &amp; Conditions</a></p>
     </article>
