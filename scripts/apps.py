@@ -35,4 +35,5 @@ APPS = [
     ('pawsandsuds', 'Paws &amp; Suds 3D', 'com.pawsandsuds.game', 'https://ultimateplaystudio.com/pawsandsuds/privacy/', False),
     ('zerogflip', 'Zero-G Flip 3D', 'com.zerogflip3d.game', 'https://ultimateplaystudio.com/zerogflip/privacy/', False),
     ('pocketgolf', 'Pocket Golf', 'com.pocketgolfodyssey.game', 'https://ultimateplaystudio.com/pocketgolf/privacy/', False),
+    ('carromroyale', 'Carrom Royale', 'com.carromroyale.boardgame', 'https://ultimateplaystudio.com/carromroyale/privacy/', False),
 ]

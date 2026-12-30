@@ -573,4 +573,20 @@ APPS = {
              'Yes. It is free to play, with ads and optional in-app purchases, and needs no account. Every hole works offline; ads and purchases need a connection.'),
         ],
     },
+    'carromroyale': {
+        'title': 'Carrom Royale – Offline Carrom Board Game',
+        'description': 'Play carrom against the computer, or with two or four players on one phone. Classic and Freestyle rules, a Pro board with small pockets, fully offline.',
+        'category': 'GameApplication', 'genre': 'Board',
+        'share': 'Classic carrom, fully offline.',
+        'faq': [
+            ('How do you shoot in Carrom Royale?',
+             'Slide the striker along your line, then pull back from it and let go. The aim line shows the direction and turns from green to red as the power goes up. You can also turn on flick to shoot in the pause menu.'),
+            ('What are the Classic and Freestyle rules?',
+             'In Classic you pocket all the coins of your colour, and the queen must be covered by pocketing one of your own coins. In Freestyle any coin scores: 20 points for white, 10 for black and 50 for the queen.'),
+            ('Can I play with friends?',
+             'Yes, on the same phone. Two players can take turns, or four can play Doubles in two teams. There is no online play.'),
+            ('Is Carrom Royale free, and does it work offline?',
+             'Yes. It is free, with no ads and no in-app purchases. Every mode works offline and there is no account to create.'),
+        ],
+    },
 }
