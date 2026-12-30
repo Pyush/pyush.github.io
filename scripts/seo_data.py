@@ -425,6 +425,25 @@ APPS = {
              'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. A short ad may appear when you leave the game-over screen, at most once every 90 seconds, and reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
         ],
     },
+    'busjamescape': {
+        'title': 'Bus Jam Escape – 3D Bus & Traffic Jam Puzzle',
+        'description': ('Clear the parking jam, match bus colors to the waiting passengers and send everyone home. '
+                        '50 levels, a Daily Jam and five boosters. Plays offline.'),
+        'category': 'GameApplication', 'genre': 'Puzzle',
+        'share': 'Clear the jam and get everyone on board',
+        'faq': [
+            ('How do you play Bus Jam Escape?',
+             'Tap a car or bus to drive it out in the direction of its arrow. If the way is blocked, move the other vehicle first. Passengers board the vehicle that matches their color, and full vehicles drive away and free up a parking space. Seat every passenger to win the level.'),
+            ('How many levels are there?',
+             'There are 50 levels, plus a new Daily Jam puzzle every day. Every level can be solved without boosters.'),
+            ('What are boosters?',
+             'Undo takes back your last move, Shuffle swaps the vehicle colors, Magnet pulls matching passengers on board, VIP Bus sends one vehicle off right away, and +1 Slot opens an extra parking space. You can get more with coins or by watching a short video.'),
+            ('Is there an option for color-blind players?',
+             'Yes. Turn on Color Letters in the settings and each color is also marked with a letter.'),
+            ('Is Bus Jam Escape free, and does it work offline?',
+             'Yes. It is free to play, needs no account and plays offline; ads and purchases need a connection. Once you have cleared the first five levels, a short ad may appear between levels, at most once every 90 seconds. Reward videos play only when you choose one. There are no banner ads. Optional purchases include a one-time Remove Ads bundle, coin packs and a booster pack.'),
+        ],
+    },
     'splashblaster': {
         'title': 'Splash Blaster – 3D Waterpark Puzzle-Shooter',
         'description': ('Aim your water blaster, bounce shots off the pool walls and match colours to set off '
