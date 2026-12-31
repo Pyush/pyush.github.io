@@ -138,6 +138,14 @@
       "category": "games"
     },
     {
+      "id": "com.tinysiege.game",
+      "name": "Tiny Siege 3D",
+      "subtitle": "Catapult Castle Game",
+      "tagline": "Aim your catapult, topple fortresses and shatter the crystals inside: 100 levels.",
+      "icon": "https://ultimateplaystudio.com/assets/tinysiege-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",

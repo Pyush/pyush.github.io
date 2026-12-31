@@ -30,7 +30,7 @@ APPS = [
     ('splashblaster', 'Splash Blaster', 'com.splashblaster.game', 'https://ultimateplaystudio.com/splashblaster/privacy/', True),
     ('coilclash', 'Coil Clash', 'com.coilclash.game', 'https://ultimateplaystudio.com/coilclash/privacy/', True),
     ('turbocourier', 'Turbo Courier 3D', 'com.turbocourier3d.game', 'https://ultimateplaystudio.com/turbocourier/privacy/', False),
-    ('tinysiege', 'Tiny Siege 3D', 'com.tinysiege.game', 'https://ultimateplaystudio.com/tinysiege/privacy/', False),
+    ('tinysiege', 'Tiny Siege 3D', 'com.tinysiege.game', 'https://ultimateplaystudio.com/tinysiege/privacy/', True),
     ('dominorush', 'Domino Rush 3D', 'com.dominorush.game', 'https://ultimateplaystudio.com/dominorush/privacy/', False),
     ('pawsandsuds', 'Paws &amp; Suds 3D', 'com.pawsandsuds.game', 'https://ultimateplaystudio.com/pawsandsuds/privacy/', False),
     ('zerogflip', 'Zero-G Flip 3D', 'com.zerogflip3d.game', 'https://ultimateplaystudio.com/zerogflip/privacy/', False),
