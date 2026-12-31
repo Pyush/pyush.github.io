@@ -146,6 +146,14 @@
       "category": "games"
     },
     {
+      "id": "com.pawsandsuds.game",
+      "name": "Paws & Suds 3D",
+      "subtitle": "Pet Salon",
+      "tagline": "Wash muddy pets, blow-dry them fluffy, dress them up and snap the makeover.",
+      "icon": "https://ultimateplaystudio.com/assets/pawsandsuds-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",

@@ -32,7 +32,7 @@ APPS = [
     ('turbocourier', 'Turbo Courier 3D', 'com.turbocourier3d.game', 'https://ultimateplaystudio.com/turbocourier/privacy/', False),
     ('tinysiege', 'Tiny Siege 3D', 'com.tinysiege.game', 'https://ultimateplaystudio.com/tinysiege/privacy/', True),
     ('dominorush', 'Domino Rush 3D', 'com.dominorush.game', 'https://ultimateplaystudio.com/dominorush/privacy/', False),
-    ('pawsandsuds', 'Paws &amp; Suds 3D', 'com.pawsandsuds.game', 'https://ultimateplaystudio.com/pawsandsuds/privacy/', False),
+    ('pawsandsuds', 'Paws &amp; Suds 3D', 'com.pawsandsuds.game', 'https://ultimateplaystudio.com/pawsandsuds/privacy/', True),
     ('zerogflip', 'Zero-G Flip 3D', 'com.zerogflip3d.game', 'https://ultimateplaystudio.com/zerogflip/privacy/', False),
     ('pocketgolf', 'Pocket Golf', 'com.pocketgolfodyssey.game', 'https://ultimateplaystudio.com/pocketgolf/privacy/', False),
     ('carromroyale', 'Carrom Royale', 'com.carromroyale.boardgame', 'https://ultimateplaystudio.com/carromroyale/privacy/', False),

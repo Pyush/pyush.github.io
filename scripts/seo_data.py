@@ -536,9 +536,9 @@ APPS = {
             ('Which pets can I groom?',
              'Golden Puppy, Fluffy Corgi, Calico Kitten and Lop Bunny. The Royal Poodle and the Show Cat visit as VIP guests.'),
             ('Is Paws & Suds 3D free?',
-             'Yes, it is free to play. It has ads and optional in-app purchases: coin and gem packs, No More Ads, the Royal Pet Pack and a monthly VIP Groomer Pass.'),
+             'Yes, it is free to play, with no ads. There are optional in-app purchases: coin and gem packs, the Royal Pet Pack and a monthly VIP Groomer Pass.'),
             ('Can I play offline?',
-             'Yes. Grooming, dress-up and upgrades work without internet, and your progress stays on your device. Ads and purchases need a connection.'),
+             'Yes. Grooming, dress-up and upgrades work without internet, and your progress stays on your device. Only purchases need a connection.'),
         ],
     },
     'zerogflip': {
