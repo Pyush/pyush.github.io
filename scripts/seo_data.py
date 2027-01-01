@@ -589,4 +589,20 @@ APPS = {
              'Yes. It is free to play, with some ads and optional purchases. Everything except online matches works offline, and there is no sign-up.'),
         ],
     },
+    'prizearcade': {
+        'title': 'Prize Arcade 3D – Claw Machine Game',
+        'description': 'A 3D claw machine game with no ads. Line up the claw, grab plushies, dinos and capsules, and fill a shelf with 60 prizes. Free to play, no sign-up.',
+        'category': 'GameApplication', 'genre': 'Arcade',
+        'share': 'Grab it, win it, fill your shelf.',
+        'faq': [
+            ('How do you play Prize Arcade 3D?',
+             'Move the claw with the joystick until the light is over the toy you want, then tap Drop Claw. Grabs near the centre of a toy hold best. If the toy reaches the chute, it is yours to keep on the shelf or sell for Coins.'),
+            ('Can I win real prizes?',
+             'No. Every prize is virtual and stays in the game. Prizes, Tokens, Coins and Gems cannot be exchanged for money or real toys.'),
+            ('Are the chances of winning shown?',
+             'Yes. Settings lists the grip chance for each rarity and the odds for each capsule, and the daily wheel shows the chance of every prize. After several empty grabs in a row, the next grab always holds.'),
+            ('Is Prize Arcade 3D free, and does it have ads?',
+             'It is free to play and has no ads. Purchases are optional, and there is no sign-up. You can play offline.'),
+        ],
+    },
 }

@@ -36,4 +36,5 @@ APPS = [
     ('zerogflip', 'Zero-G Flip 3D', 'com.zerogflip3d.game', 'https://ultimateplaystudio.com/zerogflip/privacy/', False),
     ('pocketgolf', 'Pocket Golf', 'com.pocketgolfodyssey.game', 'https://ultimateplaystudio.com/pocketgolf/privacy/', True),
     ('carromroyale', 'Carrom Maharaja', 'com.carrommaharaja.game', 'https://ultimateplaystudio.com/carromroyale/privacy/', False),
+    ('prizearcade', 'Prize Arcade 3D', 'com.ultimateplaystudio.prizearcade3d', 'https://ultimateplaystudio.com/prizearcade/privacy/', False),
 ]

@@ -74,6 +74,8 @@
   --pocketgolf-2: #1565a8;
   --carromroyale: #7c2f1e;
   --carromroyale-2: #8a5600;
+  --prizearcade: #93309b;
+  --prizearcade-2: #0b6f85;
   --busjamescape: #c2410c;
   --busjamescape-2: #1d5fc4;
   --shadow: 0 1px 2px rgb(20 18 40 / 6%), 0 8px 24px rgb(20 18 40 / 6%);
@@ -155,6 +157,8 @@
   --pocketgolf-2: #7cc4ff;
   --carromroyale: #f0a78f;
   --carromroyale-2: #ecc06a;
+  --prizearcade: #eaa0f0;
+  --prizearcade-2: #7fd8ea;
   --busjamescape: #ff9a5c;
   --busjamescape-2: #7ab8ff;
     --shadow: none;
@@ -236,6 +240,8 @@
   --pocketgolf-2: #7cc4ff;
   --carromroyale: #f0a78f;
   --carromroyale-2: #ecc06a;
+  --prizearcade: #eaa0f0;
+  --prizearcade-2: #7fd8ea;
   --busjamescape: #ff9a5c;
   --busjamescape-2: #7ab8ff;
   --shadow: none;
@@ -426,6 +432,7 @@ a { color: inherit; }
 .zerogflip { --accent: var(--zerogflip); --accent-2: var(--zerogflip-2); }
 .pocketgolf { --accent: var(--pocketgolf); --accent-2: var(--pocketgolf-2); }
 .carromroyale { --accent: var(--carromroyale); --accent-2: var(--carromroyale-2); }
+.prizearcade { --accent: var(--prizearcade); --accent-2: var(--prizearcade-2); }
 .busjamescape { --accent: var(--busjamescape); --accent-2: var(--busjamescape-2); }
 
 /* Buttons */
