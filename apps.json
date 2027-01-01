@@ -154,6 +154,14 @@
       "category": "games"
     },
     {
+      "id": "com.pocketgolfodyssey.game",
+      "name": "Pocket Golf",
+      "subtitle": "3D Mini Golf",
+      "tagline": "Putt past windmills, through portals and over lava on floating islands. Plays offline.",
+      "icon": "https://ultimateplaystudio.com/assets/pocketgolf-icon.png",
+      "category": "games"
+    },
+    {
       "id": "com.undercoverimpostor.app",
       "name": "Undercover",
       "subtitle": "Word Impostor",
